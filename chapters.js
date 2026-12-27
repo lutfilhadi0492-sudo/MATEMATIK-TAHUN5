@@ -303,7 +303,167 @@ const CHAPTERS = [
       { question: "19. Harga asal beg ialah RM 120. Selepas diskaun 15%, berapakah harga baharu beg itu?", options: ["RM 18", "RM 102", "RM 105", "RM 108"], answer: 1, explanation: "Diskaun = RM 18; Harga baharu = RM 120 − RM 18 = RM 102." },
       { question: "20. Tangki ada 85.5 L air. Sebanyak 28.75 L dan 19.4 L digunakan, kemudian 30.8 L diisi semula. Berapa L air sekarang?", options: ["67.15 L", "68.15 L", "69.15 L", "37.35 L"], answer: 1, explanation: "85.5 − 28.75 − 19.4 + 30.8 = 68.15 L." }
     ]
+  },
+  {
+    id: "tajuk3",
+    title: "Tajuk 3: Wang",
+    guided: [
+      {
+        question: "Langkah 1: Hitung RM 245,800.50 + RM 138,450.75.",
+        formula: "Luruskan titik perpuluhan sen (2 tempat perpuluhan) dan tulis simbol RM",
+        steps: [
+          "Susun kedua-dua nilai wang secara menegak mengikut titik perpuluhan.",
+          "Tambah bahagian sen dahulu: 50 sen + 75 sen = 125 sen (RM 1.25).",
+          "Tambah bahagian ringgit: RM 245,800 + RM 138,450 + RM 1.25 = RM 384,251.25."
+        ],
+        options: ["RM 384,251.25", "RM 383,251.25", "RM 384,151.25", "RM 374,251.25"],
+        answer: 0,
+        explanation: "RM 245,800.50 + RM 138,450.75 = RM 384,251.25."
+      },
+      {
+        question: "Langkah 2: Hitung RM 48,650.40 ÷ 12.",
+        formula: "Bahagi nilai wang seperti nombor perpuluhan dan kekalkan kedudukan titik sen",
+        steps: [
+          "Bahagi 48 dengan 12 = 4.",
+          "Bahagi 650 dengan 12 = 54 baki 2 (200 sen + 40 sen = 240 sen).",
+          "240 sen ÷ 12 = 20 sen → Jawapan: RM 4,054.20."
+        ],
+        options: ["RM 4,054.20", "RM 4,540.20", "RM 4,050.20", "RM 405.42"],
+        answer: 0,
+        explanation: "RM 48,650.40 ÷ 12 = RM 4,054.20."
+      },
+      {
+        question: "Langkah 3: Hitung RM 50,000 − RM 3,250 × 8.",
+        formula: "Hukum KuDaBaTaTo / BODMAS: Selesaikan Darab (×) sebelum Tolak (−)",
+        steps: [
+          "Selesaikan operasi darab dahulu: RM 3,250 × 8 = RM 26,000.",
+          "Kemudian tolakkan daripada RM 50,000.",
+          "RM 50,000 − RM 26,000 = RM 24,000."
+        ],
+        options: ["RM 374,000", "RM 24,000", "RM 26,000", "RM 46,750"],
+        answer: 1,
+        explanation: "Darab didahulukan: RM 50,000 − RM 26,000 = RM 24,000."
+      },
+      {
+        question: "Langkah 4: Apakah perbezaan utama antara Simpanan dengan Pelaburan?",
+        formula: "Simpanan = Risiko rendah & pulangan tetap | Pelaburan = Berisiko & pulangan berpotensi tinggi",
+        steps: [
+          "Simpanan bank dijamin selamat tetapi kadar faedahnya rendah.",
+          "Pelaburan (saham/amanah saham) boleh memberi dividen tinggi tetapi nilainya boleh naik atau turun.",
+          "Pilih pernyataan yang tepat menerangkan ciri kedua-duanya."
+        ],
+        options: [
+          "Simpanan tiada risiko dengan pulangan rendah; pelaburan berisiko tetapi pulangan berpotensi lebih tinggi",
+          "Simpanan memberi pulangan lebih tinggi berbanding pelaburan",
+          "Pelaburan dijamin tidak akan mengalami sebarang kerugian",
+          "Simpanan dan pelaburan mempunyai tahap risiko yang sama"
+        ],
+        answer: 0,
+        explanation: "Simpanan lebih selamat dengan pulangan rendah, manakala pelaburan mempunyai risiko untuk pulangan lebih tinggi."
+      },
+      {
+        question: "Langkah 5: Encik Hafiz menyimpan RM 10,000 dengan faedah mudah 3% setahun selama 2 tahun. Hitung jumlah faedah mudahnya.",
+        formula: "Faedah Mudah = Simpanan Asal × Kadar Faedah (%) × Tempoh (Tahun)",
+        steps: [
+          "Faedah setahun = RM 10,000 × 3/100 = RM 300.",
+          "Untuk 2 tahun = RM 300 × 2 = RM 600.",
+          "Jumlah faedah mudah ialah RM 600."
+        ],
+        options: ["RM 300", "RM 600", "RM 609", "RM 10,600"],
+        answer: 1,
+        explanation: "Faedah mudah = RM 10,000 × 3% × 2 tahun = RM 600."
+      },
+      {
+        question: "Langkah 6: Simpanan RM 10,000 diberi faedah kompaun 3% setahun. Berapakah baki simpanan pada akhir Tahun ke-2?",
+        formula: "Faedah Kompaun = Faedah dikira atas (Simpanan Asal + Faedah Terkumpul)",
+        steps: [
+          "Tahun 1: RM 10,000 × 3% = RM 300 → Baki Tahun 1 = RM 10,300.",
+          "Tahun 2: RM 10,300 × 3% = RM 309.",
+          "Baki akhir Tahun 2 = RM 10,300 + RM 309 = RM 10,609."
+        ],
+        options: ["RM 10,600", "RM 10,609", "RM 10,309", "RM 10,900"],
+        answer: 1,
+        explanation: "Tahun 1 = RM 10,300; Faedah Tahun 2 (3% × RM 10,300) = RM 309; Baki = RM 10,609."
+      },
+      {
+        question: "Langkah 7: Apakah maksud 'Kredit' dalam pengurusan kewangan?",
+        formula: "Kredit = Beli dahulu, bayar kemudian | Hutang = Wang dipinjam yang wajib dibayar balik",
+        steps: [
+          "Kemudahan kad kredit atau pinjaman membolehkan pembelian dibuat sekarang.",
+          "Pembeli akan membayar secara ansuran atau pada tarikh bil ditetapkan.",
+          "Oleh itu, kredit bermaksud kemudahan menangguhkan bayaran."
+        ],
+        options: [
+          "Kemudahan membeli barang dahulu dan membayarnya kemudian",
+          "Wang tunai percuma yang diberikan oleh pihak bank",
+          "Potongan harga semasa jualan murah",
+          "Harta benda yang dimiliki sepenuhnya tanpa pinjaman"
+        ],
+        answer: 0,
+        explanation: "Kredit ialah kemudahan membeli barang atau perkhidmatan dahulu dan membayarnya kemudian."
+      },
+      {
+        question: "Langkah 8: Harga tunai motosikal ialah RM 6,800. Secara kredit, deposit ialah RM 800 dan ansuran RM 280 selama 24 bulan. Hitung harga kredit.",
+        formula: "Harga Kredit = Deposit + (Bayaran Bulanan × Bilangan Bulan)",
+        steps: [
+          "Jumlah ansuran 24 bulan = RM 280 × 24 = RM 6,720.",
+          "Tambahkan dengan deposit RM 800.",
+          "RM 800 + RM 6,720 = RM 7,520."
+        ],
+        options: ["RM 6,720", "RM 7,520", "RM 7,080", "RM 7,600"],
+        answer: 1,
+        explanation: "Harga kredit = RM 800 + (RM 280 × 24) = RM 7,520."
+      },
+      {
+        question: "Langkah 9: Harga kos komputer riba ialah RM 3,450 dan dijual pada harga RM 4,120. Hitung keuntungannya.",
+        formula: "Untung = Harga Jual − Harga Kos",
+        steps: [
+          "Pastikan Harga Jual lebih tinggi daripada Harga Kos.",
+          "Tolakkan RM 4,120 − RM 3,450.",
+          "Keuntungan ialah RM 670."
+        ],
+        options: ["RM 570", "RM 670", "RM 770", "RM 630"],
+        answer: 1,
+        explanation: "Untung = RM 4,120 − RM 3,450 = RM 670."
+      },
+      {
+        question: "Langkah 10: Aset Encik Danial bernilai RM 113,500 manakala liabilitinya ialah RM 39,050. Hitung nilai bersih hartanya.",
+        formula: "Nilai Bersih = Jumlah Aset (Harta) − Jumlah Liabiliti (Hutang)",
+        steps: [
+          "Aset ialah harta yang dimiliki (RM 113,500).",
+          "Liabiliti ialah tanggungan hutang (RM 39,050).",
+          "RM 113,500 − RM 39,050 = RM 74,450."
+        ],
+        options: ["RM 74,450", "RM 84,450", "RM 152,550", "RM 73,450"],
+        answer: 0,
+        explanation: "Nilai bersih = RM 113,500 − RM 39,050 = RM 74,450."
+     }
+    ],
+          quiz: [
+      { question: "1. Hitung: RM 384,650.45 + RM 219,875.80 =", options: ["RM 604,526.25", "RM 603,526.25", "RM 604,426.25", "RM 594,526.25"], answer: 0, explanation: "RM 384,650.45 + RM 219,875.80 = RM 604,526.25." },
+      { question: "2. Hitung: RM 900,000 − RM 462,815.35 =", options: ["RM 437,184.65", "RM 438,184.65", "RM 537,184.65", "RM 437,284.65"], answer: 0, explanation: "RM 900,000.00 − RM 462,815.35 = RM 437,184.65." },
+      { question: "3. Hitung: RM 34,850.60 × 18 =", options: ["RM 627,310.80", "RM 626,310.80", "RM 627,300.80", "RM 617,310.80"], answer: 0, explanation: "RM 34,850.60 × 18 = RM 627,310.80." },
+      { question: "4. Hitung: RM 745,200 ÷ 24 =", options: ["RM 31,050", "RM 31,500", "RM 30,150", "RM 32,050"], answer: 0, explanation: "RM 745,200 ÷ 24 = RM 31,050." },
+      { question: "5. Hitung: RM 125,000 + RM 18,450 × 15 =", options: ["RM 2,151,750", "RM 401,750", "RM 391,750", "RM 276,750"], answer: 1, explanation: "RM 18,450 × 15 = RM 276,750; + RM 125,000 = RM 401,750." },
+      { question: "6. Encik Hafiz menyimpan RM 20,000 dengan faedah mudah 4% setahun. Hitung faedah selepas 1 tahun.", options: ["RM 400", "RM 800", "RM 8,000", "RM 20,800"], answer: 1, explanation: "RM 20,000 × 4/100 × 1 = RM 800." },
+      { question: "7. Puan Aminah melabur RM 50,000 dengan pulangan mudah 5% setahun. Berapa jumlah wangnya selepas 3 tahun?", options: ["RM 7,500", "RM 52,500", "RM 57,500", "RM 55,000"], answer: 2, explanation: "Faedah 3 tahun = RM 7,500; Jumlah = RM 50,000 + RM 7,500 = RM 57,500." },
+      { question: "8. Simpanan RM 8,000 diberi faedah kompaun 5% setahun. Hitung faedah pada tahun pertama.", options: ["RM 400", "RM 420", "RM 800", "RM 8,400"], answer: 0, explanation: "RM 8,000 × 5/100 = RM 400." },
+      { question: "9. Berdasarkan Soalan 8, berapakah baki simpanan pada akhir tahun kedua?", options: ["RM 8,800", "RM 8,820", "RM 8,420", "RM 8,840"], answer: 1, explanation: "Tahun 1 = RM 8,400; Faedah Tahun 2 (5% × RM 8,400) = RM 420; Baki = RM 8,820." },
+      { question: "10. Manakah antara berikut merupakan contoh liabiliti (hutang)?", options: ["Wang tunai di bank", "Rumah yang habis dibayar", "Baki pinjaman kereta", "Simpanan tetap"], answer: 2, explanation: "Baki pinjaman kereta ialah tanggungan hutang (liabiliti)." },
+      { question: "11. Harga tunai sofa ialah RM 4,500. Secara kredit, deposit ialah RM 500 dan ansuran RM 200 selama 24 bulan. Hitung harga kredit.", options: ["RM 4,800", "RM 5,300", "RM 5,000", "RM 5,500"], answer: 1, explanation: "RM 500 + (RM 200 × 24) = RM 5,300." },
+      { question: "12. Berdasarkan Soalan 11, berapakah beza harga antara pembelian secara kredit dengan tunai?", options: ["RM 300", "RM 500", "RM 800", "RM 1,000"], answer: 2, explanation: "RM 5,300 − RM 4,500 = RM 800." },
+      { question: "13. Peniaga membeli barang pada harga kos RM 1,280 dan menjualnya pada harga RM 1,150. Nyatakan untung atau ruginya.", options: ["Untung RM 130", "Rugi RM 130", "Rugi RM 230", "Untung RM 230"], answer: 1, explanation: "Harga kos > harga jual, maka rugi RM 1,280 − RM 1,150 = RM 130." },
+      { question: "14. Harga asal televisyen ialah RM 4,800. Selepas diskaun 20%, berapakah harga televisyen itu?", options: ["RM 960", "RM 3,840", "RM 3,940", "RM 4,600"], answer: 1, explanation: "Diskaun = RM 960; Harga baharu = RM 4,800 − RM 960 = RM 3,840." },
+      { question: "15. Encik Razak membeli barangan bernilai RM 650 dan menerima rebat tunai RM 35. Berapa bayaran bersihnya?", options: ["RM 615", "RM 625", "RM 685", "RM 605"], answer: 0, explanation: "RM 650 − RM 35 = RM 615." },
+      { question: "16. Syarikat Maju ada modal RM 850,000. Ia membeli 3 buah van berharga RM 145,000 sebuah dan belanja RM 92,400 ubah suai. Berapa baki modal?", options: ["RM 322,600", "RM 415,000", "RM 612,600", "RM 312,600"], answer: 0, explanation: "Van = RM 435,000; Baki = RM 850,000 − RM 435,000 − RM 92,400 = RM 322,600." },
+      { question: "17. Harga tunai peti sejuk ialah RM 3,200. Deposit RM 500 dan baki dibayar dalam 12 bulan dengan faedah 6% setahun ke atas baki. Hitung ansuran bulanan.", options: ["RM 225.00", "RM 238.50", "RM 240.00", "RM 266.67"], answer: 1, explanation: "Baki = RM 2,700; Faedah = RM 162; Jumlah = RM 2,862 ÷ 12 = RM 238.50." },
+      { question: "18. Puan Nora menyimpan RM 30,000 selama 2 tahun dengan faedah kompaun 4% setahun. Hitung jumlah faedah diperoleh.", options: ["RM 2,400", "RM 2,448", "RM 1,248", "RM 32,448"], answer: 1, explanation: "Tahun 1 = RM 1,200; Tahun 2 (4% × RM 31,200) = RM 1,248; Jumlah faedah = RM 2,448." },
+      { question: "19. Kedai membeli 15 set sofa dengan kos RM 37,500 dan menjual kesemuanya pada harga RM 2,950 setiap set. Hitung jumlah keuntungan.", options: ["RM 6,750", "RM 44,250", "RM 5,750", "RM 7,750"], answer: 0, explanation: "Jualan = RM 2,950 × 15 = RM 44,250; Untung = RM 44,250 − RM 37,500 = RM 6,750." },
+      { question: "20. Aset: simpanan RM 48,500 & kereta RM 65,000. Liabiliti: pinjaman kereta RM 34,200 & kad kredit RM 4,850. Hitung nilai bersih.", options: ["RM 74,450", "RM 79,300", "RM 113,500", "RM 39,050"], answer: 0, explanation: "Aset = RM 113,500; Liabiliti = RM 39,050; Nilai bersih = RM 74,450." }
+    ]
   }
 
-    ],
+    ];
+
+  
 
