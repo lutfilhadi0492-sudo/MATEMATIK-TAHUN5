@@ -73,6 +73,7 @@ function renderQuestion() {
   cardArea.innerHTML = `
     <div class="step-badge">${label}</div>
     <h2 class="question-title">${item.question}</h2>
+        ${typeof getVisualSVG === "function" ? getVisualSVG(ch.id, currentMode, currentQuestionIndex) : ""}
     ${item.formula ? `<div class="formula-box">${item.formula}</div>` : ""}
     ${stepsHtml}
     <div class="options-grid">
