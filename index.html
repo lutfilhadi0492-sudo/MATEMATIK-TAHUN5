@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makmal Matematik Interaktif - Tahun 5 (11 Tahun)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-icon">📘</span>
+        <div>
+          <h1>Makmal Matematik Interaktif</h1>
+          <p>Nota 10 Langkah & Kuiz 20 Soalan • Tahun 5 (11 Tahun)</p>
+        </div>
+      </div>
+      <div class="chapter-select-wrap">
+        <select id="chapterSelect" aria-label="Pilih Tajuk"></select>
+      </div>
+    </header>
+
+    <nav class="mode-tabs">
+      <button id="tabGuided" class="tab-btn active">
+        📘 Tahap 1: Belajar Berpandu (10 Langkah)
+      </button>
+      <button id="tabQuiz" class="tab-btn">
+        🏆 Tahap 2: Kuiz Bab (20 Soalan)
+      </button>
+    </nav>
+
+    <main id="cardArea" class="card"></main>
+  </div>
+
+  <script src="chapters.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
