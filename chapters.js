@@ -1063,7 +1063,156 @@ const CHAPTERS = [
       { question: "19. Pada pelan berskala, jarak 1 cm mewakili 5 km. Jika jarak dua bandar pada pelan ialah 6.4 cm, hitung jarak sebenar dalam km.", options: ["30 km", "32 km", "34 km", "64 km"], answer: 1, explanation: "6.4 × 5 km = 32 km." },
       { question: "20. Seorang pekerja dibayar upah RM 96 untuk bekerja selama 8 jam. Hitung upahnya jika dia bekerja selama 11 jam.", options: ["RM 120", "RM 132", "RM 144", "RM 128"], answer: 1, explanation: "1 jam = RM 96 ÷ 8 = RM 12; 11 jam = RM 12 × 11 = RM 132." }
     ]
+  },
+      {
+    id: "tajuk8",
+    title: "Tajuk 8: Pengurusan Data dan Kebolehjadian",
+    guided: [
+      {
+        question: "Langkah 1: Sebuah carta pai menunjukkan peratusan sukan kegemaran 200 orang murid: Bola Sepak (45%), Badminton (30%), Olahraga (15%), dan Renang. Berapakah peratusan murid yang gemar Renang?",
+        formula: "Jumlah Peratusan Penuh Carta Pai = 100%",
+        steps: [
+          "Jumlahkan peratusan semua sektor yang diketahui: 45% + 30% + 15% = 90%.",
+          "Tolakkan daripada jumlah keseluruhan carta pai iaitu 100%.",
+          "100% − 90% = 10%."
+        ],
+        options: ["5%", "10%", "15%", "20%"],
+        answer: 1,
+        explanation: "100% − (45% + 30% + 15%) = 10%."
+      },
+      {
+        question: "Langkah 2: Berdasarkan carta pai 200 orang murid di atas, hitung bilangan murid yang gemar sukan Bola Sepak (45%).",
+        formula: "Kuantiti Sektor = Peratusan Sektor (%) × Jumlah Keseluruhan",
+        steps: [
+          "Tukar 45% kepada pecahan: 45/100.",
+          "Darabkan dengan jumlah murid: 45/100 × 200.",
+          "45 × 2 = 90 orang murid."
+        ],
+        options: ["45 orang", "80 orang", "90 orang", "110 orang"],
+        answer: 2,
+        explanation: "45/100 × 200 = 90 orang murid."
+      },
+      {
+        question: "Langkah 3: Cari MOD bagi set data skor kuiz berikut: 8, 6, 9, 8, 7, 8, 10.",
+        formula: "Mod = Nilai data yang PALING KERAP muncul (kekerapan tertinggi)",
+        steps: [
+          "Kira kekerapan setiap nombor: 6 (1 kali), 7 (1 kali), 8 (3 kali), 9 (1 kali), 10 (1 kali).",
+          "Nombor 8 muncul sebanyak 3 kali (paling banyak).",
+          "Maka mod ialah 8."
+        ],
+        options: ["7", "8", "9", "10"],
+        answer: 1,
+        explanation: "Nombor 8 mempunyai kekerapan paling tinggi iaitu 3 kali."
+      },
+      {
+        question: "Langkah 4: Cari MEDIAN bagi set data bilangan ganjil berikut: 14, 9, 21, 11, 18.",
+        formula: "Median = Nilai TENGAH selepas data disusun mengikut tertib menaik atau menurun",
+        steps: [
+          "Susun data mengikut tertib menaik: 9, 11, 14, 18, 21.",
+          "Terdapat 5 nombor (bilangan ganjil), maka ambil nombor tepat di tengah (kedudukan ke-3).",
+          "Nombor di tengah ialah 14."
+        ],
+        options: ["11", "14", "18", "21"],
+        answer: 1,
+        explanation: "Susunan menaik: 9, 11, [14], 18, 21 → Median = 14."
+      },
+      {
+        question: "Langkah 5: Cari MEDIAN bagi set data bilangan genap berikut: 20, 12, 16, 24, 14, 18.",
+        formula: "Median (Data Genap) = (Hasil Tambah Dua Nilai Tengah) ÷ 2",
+        steps: [
+          "Susun data mengikut tertib menaik: 12, 14, 16, 18, 20, 24.",
+          "Dua nombor di tengah ialah 16 dan 18.",
+          "Hitung puratanya: (16 + 18) ÷ 2 = 34 ÷ 2 = 17."
+        ],
+        options: ["16", "17", "18", "34"],
+        answer: 1,
+        explanation: "Dua nilai tengah ialah 16 dan 18 → (16 + 18) ÷ 2 = 17."
+      },
+      {
+        question: "Langkah 6: Hitung MIN (purata) bagi markah ujian berikut: 75, 80, 85, 90, 70.",
+        formula: "Min = Jumlah Semua Nilai Data ÷ Bilangan Data",
+        steps: [
+          "Jumlahkan semua markah: 75 + 80 + 85 + 90 + 70 = 400.",
+          "Bilangan data ialah 5.",
+          "Min = 400 ÷ 5 = 80."
+        ],
+        options: ["75", "80", "85", "400"],
+        answer: 1,
+        explanation: "Min = 400 ÷ 5 = 80."
+      },
+      {
+        question: "Langkah 7: Hitung JULAT bagi data suhu harian berikut: 28°C, 33°C, 26°C, 35°C, 30°C.",
+        formula: "Julat = Nilai Maksimum (Terbesar) − Nilai Minimum (Terkecil)",
+        steps: [
+          "Kenal pasti nilai maksimum (terbesar) = 35°C.",
+          "Kenal pasti nilai minimum (terkecil) = 26°C.",
+          "Julat = 35°C − 26°C = 9°C."
+        ],
+        options: ["7°C", "8°C", "9°C", "11°C"],
+        answer: 2,
+        explanation: "Julat = 35°C − 26°C = 9°C."
+      },
+      {
+        question: "Langkah 8: Min bagi 4 nombor ialah 25. Jika tiga daripada nombor itu ialah 20, 24, dan 30, apakah nilai nombor keempat?",
+        formula: "Jumlah Nilai Data = Min × Bilangan Data",
+        steps: [
+          "Hitung jumlah keseluruhan 4 nombor: 25 × 4 = 100.",
+          "Tambah tiga nombor yang diberi: 20 + 24 + 30 = 74.",
+          "Nombor keempat = 100 − 74 = 26."
+        ],
+        options: ["24", "26", "28", "30"],
+        answer: 1,
+        explanation: "Jumlah = 25 × 4 = 100; Nombor ke-4 = 100 − (20 + 24 + 30) = 26."
+      },
+      {
+        question: "Langkah 9: Apakah tahap kebolehjadian bagi peristiwa 'Hari selepas hari Isnin ialah hari Selasa'?",
+        formula: "5 Tahap Kebolehjadian: Pasti | Kemungkinan Besar | Sama Kemungkinan | Kemungkinan Kecil | Mustahil",
+        steps: [
+          "Dalam kalendar mingguan, hari selepas Isnin sentiasa hari Selasa tanpa pengecualian.",
+          "Peristiwa yang 100% pasti berlaku dikelaskan sebagai 'Pasti'.",
+          "Jawapannya ialah Pasti."
+        ],
+        options: ["Pasti", "Kemungkinan besar", "Sama kemungkinan", "Mustahil"],
+        answer: 0,
+        explanation: "Hari selepas Isnin sentiasa hari Selasa, maka tahap kebolehjadiannya ialah Pasti."
+      },
+      {
+        question: "Langkah 10: Sebiji dadu adil dilambung sekali. Apakah kebolehjadian mendapat nombor genap?",
+        formula: "Sama Kemungkinan = Bilangan kesudahan berlaku sama banyak dengan tidak berlaku (50% : 50%)",
+        steps: [
+          "Dadu mempunyai 6 muka bernombor: 1, 2, 3, 4, 5, 6.",
+          "Nombor genap ada 3 (2, 4, 6) dan nombor ganjil ada 3 (1, 3, 5).",
+          "Kerana peluangnya sama banyak (3 lawan 3), kebolehjadiannya ialah Sama kemungkinan."
+        ],
+        options: ["Pasti", "Kemungkinan besar", "Sama kemungkinan", "Kemungkinan kecil"],
+        answer: 2,
+        explanation: "Terdapat 3 nombor genap dan 3 nombor ganjil pada dadu, maka tahapnya ialah Sama kemungkinan."
+      }
+    ],
+        quiz: [
+      { question: "1. Sebuah carta pai membahagikan 120 biji buah kepada 4 bahagian sama besar. Berapakah bilangan buah bagi satu bahagian?", options: ["20", "30", "40", "60"], answer: 1, explanation: "120 ÷ 4 = 30 biji buah." },
+      { question: "2. Dalam carta pai perbelanjaan RM 800, sektor Makanan mewakili 35%. Hitung wang dibelanjakan untuk Makanan.", options: ["RM 240", "RM 280", "RM 320", "RM 350"], answer: 1, explanation: "35/100 × RM 800 = RM 280." },
+      { question: "3. Carta pai menunjukkan gred 80 orang murid: A (25%), B (40%), C (20%), dan selebihnya D. Hitung bilangan murid mendapat gred D.", options: ["10 orang", "12 orang", "15 orang", "16 orang"], answer: 1, explanation: "Peratus D = 100% − 85% = 15%; Bilangan = 15/100 × 80 = 12 orang." },
+      { question: "4. Nyatakan MOD bagi data berikut: Merah, Biru, Hijau, Biru, Kuning, Biru, Merah.", options: ["Merah", "Biru", "Hijau", "Kuning"], answer: 1, explanation: "Biru muncul paling kerap (3 kali)." },
+      { question: "5. Cari MOD bagi set nombor: 4, 7, 5, 7, 9, 4, 7, 6.", options: ["4", "5", "6", "7"], answer: 3, explanation: "Nombor 7 muncul paling kerap (3 kali)." },
+      { question: "6. Cari MEDIAN bagi data: 32, 25, 40, 28, 35.", options: ["28", "32", "35", "40"], answer: 1, explanation: "Susunan menaik: 25, 28, [32], 35, 40 → Median = 32." },
+      { question: "7. Cari MEDIAN bagi data: 10, 18, 12, 16, 20, 14.", options: ["14", "15", "16", "17"], answer: 1, explanation: "Susunan: 10, 12, [14, 16], 18, 20 → (14 + 16) ÷ 2 = 15." },
+      { question: "8. Hitung MIN bagi set data: 12, 15, 18, 21, 24.", options: ["16", "18", "20", "90"], answer: 1, explanation: "Jumlah = 90; Min = 90 ÷ 5 = 18." },
+      { question: "9. Hitung JULAT bagi set data: RM 45, RM 18, RM 62, RM 29, RM 54.", options: ["RM 36", "RM 44", "RM 45", "RM 62"], answer: 1, explanation: "Maksimum (RM 62) − Minimum (RM 18) = RM 44." },
+      { question: "10. Jisim 4 orang murid ialah 38 kg, 42 kg, 45 kg, dan 35 kg. Hitung min jisim mereka.", options: ["39 kg", "40 kg", "41 kg", "42 kg"], answer: 1, explanation: "(38 + 42 + 45 + 35) ÷ 4 = 160 ÷ 4 = 40 kg." },
+      { question: "11. Berdasarkan Soalan 10 (38 kg, 42 kg, 45 kg, 35 kg), hitung julat jisim mereka.", options: ["7 kg", "8 kg", "10 kg", "12 kg"], answer: 2, explanation: "45 kg − 35 kg = 10 kg." },
+      { question: "12. Min bagi 5 nombor ialah 16. Hitung jumlah kesemua 5 nombor itu.", options: ["60", "70", "80", "90"], answer: 2, explanation: "Jumlah = Min × Bilangan = 16 × 5 = 80." },
+      { question: "13. Min wang saku 3 orang murid ialah RM 8. Jika wang saku dua orang murid ialah RM 7 dan RM 10, berapakah wang saku murid ketiga?", options: ["RM 6", "RM 7", "RM 8", "RM 9"], answer: 1, explanation: "Jumlah = RM 8 × 3 = RM 24; Murid ke-3 = RM 24 − (RM 7 + RM 10) = RM 7." },
+      { question: "14. Nyatakan tahap kebolehjadian: 'Bulan Februari mempunyai 30 hari'.", options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"], answer: 0, explanation: "Bulan Februari hanya mempunyai 28 atau 29 hari, tidak pernah 30 hari (Mustahil)." },
+      { question: "15. Nyatakan tahap kebolehjadian: 'Sekeping syiling adil dilambung dan mendapat gambar (kepala)'.", options: ["Pasti", "Kemungkinan besar", "Sama kemungkinan", "Mustahil"], answer: 2, explanation: "Syiling mempunyai 2 muka sama peluang (50% : 50%) → Sama kemungkinan." },
+      { question: "16. Sebuah kotak mengandungi 9 biji guli merah dan 1 biji guli biru. Apakah kebolehjadian sebiji guli merah dipilih secara rawak?", options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Kemungkinan besar"], answer: 3, explanation: "9 daripada 10 guli berwarna merah, peluang sangat tinggi tetapi tidak 100% → Kemungkinan besar." },
+      { question: "17. Berdasarkan kotak dalam Soalan 16 (9 merah, 1 biru), apakah kebolehjadian sebiji guli biru dipilih?", options: ["Pasti", "Kemungkinan besar", "Sama kemungkinan", "Kemungkinan kecil"], answer: 3, explanation: "Hanya 1 daripada 10 guli berwarna biru → Kemungkinan kecil." },
+      { question: "18. Nyatakan tahap kebolehjadian: 'Matahari terbit di sebelah timur'.", options: ["Pasti", "Kemungkinan besar", "Sama kemungkinan", "Mustahil"], answer: 0, explanation: "Matahari sentiasa terbit di sebelah timur (Pasti)." },
+      { question: "19. Jadual kekerapan markah kuiz: 60 (2 murid), 70 (4 murid), 80 (7 murid), 90 (3 murid). Nyatakan mod markah kuiz itu.", options: ["70", "80", "90", "7"], answer: 1, explanation: "Markah 80 mempunyai kekerapan tertinggi iaitu 7 orang murid." },
+      { question: "20. Min markah bagi 4 ujian Matematik ialah 82. Dalam ujian ke-5, Ali mendapat 92 markah. Hitung min markah baharu bagi kesemua 5 ujian itu.", options: ["84", "85", "86", "87"], answer: 0, explanation: "Jumlah 4 ujian = 82 × 4 = 328; Jumlah 5 ujian = 328 + 92 = 420; Min baharu = 420 ÷ 5 = 84." }
+    ]
   }
+
 
     
  
