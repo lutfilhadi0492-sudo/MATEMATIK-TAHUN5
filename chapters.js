@@ -757,7 +757,162 @@ const CHAPTERS = [
       { question: "19. Jisim 6 kampit beras yang sama ialah 31.5 kg. Berapakah jisim, dalam g, bagi 2 kampit beras itu?", options: ["5,250 g", "10,500 g", "10,250 g", "15,750 g"], answer: 1, explanation: "1 kampit = 31.5 ÷ 6 = 5.25 kg; 2 kampit = 10.5 kg = 10,500 g." },
       { question: "20. Sebotol jus mengandungi 2.4 liter. Air itu dituang sama banyak ke dalam 8 gelas. Berapa ml jus dalam setiap gelas?", options: ["30 ml", "250 ml", "300 ml", "350 ml"], answer: 2, explanation: "2,400 ml ÷ 8 = 300 ml." }
     ]
+  },
+      {
+    id: "tajuk6",
+    title: "Tajuk 6: Ruang",
+    guided: [
+      {
+        question: "Langkah 1: Nyatakan bilangan sisi, bucu, dan penjuru bagi sebuah pentagon sekata.",
+        formula: "Pentagon = 5 sisi | Heksagon = 6 sisi | Heptagon = 7 sisi | Oktagon = 8 sisi",
+        steps: [
+          "Pentagon sekata mempunyai 5 sisi lurus yang sama panjang dan 5 bucu.",
+          "Formula bilangan penjuru poligon = n(n − 3) ÷ 2.",
+          "Bagi n = 5: 5(5 − 3) ÷ 2 = (5 × 2) ÷ 2 = 5 penjuru."
+        ],
+        options: [
+          "5 sisi, 5 bucu, 5 penjuru",
+          "5 sisi, 5 bucu, 2 penjuru",
+          "6 sisi, 6 bucu, 9 penjuru",
+          "5 sisi, 5 bucu, 10 penjuru"
+        ],
+        answer: 0,
+        explanation: "Pentagon sekata mempunyai 5 sisi, 5 bucu, dan 5 penjuru."
+      },
+      {
+        question: "Langkah 2: Hitung hasil tambah sudut pedalaman bagi sebuah heksagon sekata.",
+        formula: "Hasil Tambah Sudut Pedalaman = (n − 2) × 180° (n = bilangan sisi)",
+        steps: [
+          "Heksagon mempunyai 6 sisi (n = 6).",
+          "Masukkan dalam formula: (6 − 2) × 180° = 4 × 180°.",
+          "4 × 180° = 720°."
+        ],
+        options: ["540°", "720°", "900°", "1,080°"],
+        answer: 1,
+        explanation: "Heksagon (6 sisi): (6 − 2) × 180° = 4 × 180° = 720°."
+      },
+      {
+        question: "Langkah 3: Berapakah nilai satu sudut pedalaman bagi sebuah oktagon sekata?",
+        formula: "Satu Sudut Pedalaman Poligon Sekata = [(n − 2) × 180°] ÷ n",
+        steps: [
+          "Oktagon mempunyai 8 sisi (n = 8).",
+          "Hasil tambah sudut pedalaman = (8 − 2) × 180° = 6 × 180° = 1,080°.",
+          "Bahagi dengan 8 bucu: 1,080° ÷ 8 = 135°."
+        ],
+        options: ["108°", "120°", "135°", "140°"],
+        answer: 2,
+        explanation: "[(8 − 2) × 180°] ÷ 8 = 1,080° ÷ 8 = 135°."
+      },
+      {
+        question: "Langkah 4: Gabungan bentuk terdiri daripada segi empat sama bersisi 6 cm yang bercantum dengan segi tiga sama sisi bersisi 6 cm. Hitung perimeter gabungan bentuk itu.",
+        formula: "Perimeter = Jumlah panjang semua sisi LUAR sahaja (jangan kira garisan cantuman di dalam)",
+        steps: [
+          "Segi empat sama mempunyai 3 sisi luar (1 sisi bercantum di dalam): 3 × 6 cm = 18 cm.",
+          "Segi tiga sama sisi mempunyai 2 sisi luar (1 sisi bercantum di dalam): 2 × 6 cm = 12 cm.",
+          "Jumlah perimeter luar = 18 cm + 12 cm = 30 cm."
+        ],
+        options: ["30 cm", "36 cm", "42 cm", "24 cm"],
+        answer: 0,
+        explanation: "Hanya 5 sisi luar dikira: 5 × 6 cm = 30 cm."
+      },
+      {
+        question: "Langkah 5: Hitung luas segi empat tepat berukuran panjang 12 cm dan lebar 5 cm.",
+        formula: "Luas Segi Empat Tepat / Segi Empat Sama = Panjang × Lebar",
+        steps: [
+          "Kenal pasti panjang = 12 cm dan lebar = 5 cm.",
+          "Darabkan: 12 cm × 5 cm.",
+          "Jawapannya ialah 60 cm²."
+        ],
+        options: ["34 cm²", "60 cm²", "17 cm²", "120 cm²"],
+        answer: 1,
+        explanation: "Luas = 12 cm × 5 cm = 60 cm²."
+      },
+      {
+        question: "Langkah 6: Hitung luas sebuah segi tiga yang mempunyai tapak 10 cm dan tinggi 8 cm.",
+        formula: "Luas Segi Tiga = 1/2 × Tapak × Tinggi",
+        steps: [
+          "Masukkan nilai tapak = 10 cm dan tinggi = 8 cm.",
+          "1/2 × 10 cm × 8 cm = 5 × 8.",
+          "Jawapannya ialah 40 cm²."
+        ],
+        options: ["80 cm²", "40 cm²", "18 cm²", "36 cm²"],
+        answer: 1,
+        explanation: "Luas segi tiga = 1/2 × 10 × 8 = 40 cm²."
+      },
+      {
+        question: "Langkah 7: Gabungan dua bentuk terdiri daripada segi empat sama bersisi 5 cm dan segi empat tepat 8 cm × 4 cm. Hitung jumlah luas gabungan bentuk itu.",
+        formula: "Luas Gabungan Bentuk = Luas Bentuk A + Luas Bentuk B",
+        steps: [
+          "Luas Bentuk A (segi empat sama) = 5 cm × 5 cm = 25 cm².",
+          "Luas Bentuk B (segi empat tepat) = 8 cm × 4 cm = 32 cm².",
+          "Jumlah luas = 25 cm² + 32 cm² = 57 cm²."
+        ],
+        options: ["57 cm²", "47 cm²", "62 cm²", "52 cm²"],
+        answer: 0,
+        explanation: "25 cm² + 32 cm² = 57 cm²."
+      },
+      {
+        question: "Langkah 8: Hitung isi padu sebuah kubus yang mempunyai panjang sisi 4 cm.",
+        formula: "Isi Padu Kubus = Sisi × Sisi × Sisi",
+        steps: [
+          "Semua sisi kubus adalah sama panjang iaitu 4 cm.",
+          "4 cm × 4 cm × 4 cm = 16 × 4.",
+          "Jawapannya ialah 64 cm³."
+        ],
+        options: ["12 cm³", "16 cm³", "48 cm³", "64 cm³"],
+        answer: 3,
+        explanation: "Isi padu kubus = 4 × 4 × 4 = 64 cm³."
+      },
+      {
+        question: "Langkah 9: Hitung isi padu sebuah kuboid berukuran panjang 9 cm, lebar 5 cm, dan tinggi 3 cm.",
+        formula: "Isi Padu Kuboid = Panjang × Lebar × Tinggi",
+        steps: [
+          "Darabkan ketiga-tiga ukuran: 9 cm × 5 cm × 3 cm.",
+          "9 × 5 = 45; kemudian 45 × 3 = 135.",
+          "Jawapannya ialah 135 cm³."
+        ],
+        options: ["17 cm³", "45 cm³", "135 cm³", "145 cm³"],
+        answer: 2,
+        explanation: "Isi padu kuboid = 9 × 5 × 3 = 135 cm³."
+      },
+      {
+        question: "Langkah 10: Sebuah kubus bersisi 3 cm diletakkan di atas sebuah kuboid berukuran 8 cm × 4 cm × 5 cm. Hitung jumlah isi padu gabungan pepejal itu.",
+        formula: "Isi Padu Gabungan Pepejal = Isi Padu Pepejal A + Isi Padu Pepejal B",
+        steps: [
+          "Isi padu kubus = 3 cm × 3 cm × 3 cm = 27 cm³.",
+          "Isi padu kuboid = 8 cm × 4 cm × 5 cm = 160 cm³.",
+          "Jumlah isi padu = 27 cm³ + 160 cm³ = 187 cm³."
+        ],
+        options: ["187 cm³", "169 cm³", "197 cm³", "177 cm³"],
+        answer: 0,
+        explanation: "27 cm³ + 160 cm³ = 187 cm³."
+      }
+    ],
+         quiz: [
+      { question: "1. Namakan poligon sekata yang mempunyai 7 sisi lurus sama panjang.", options: ["Heksagon", "Heptagon", "Oktagon", "Pentagon"], answer: 1, explanation: "Poligon sekata 7 sisi ialah Heptagon." },
+      { question: "2. Berapakah bilangan penjuru bagi sebuah heksagon sekata?", options: ["6", "8", "9", "12"], answer: 2, explanation: "n(n − 3) ÷ 2 = 6(6 − 3) ÷ 2 = 18 ÷ 2 = 9 penjuru." },
+      { question: "3. Hitung hasil tambah sudut pedalaman bagi sebuah pentagon sekata.", options: ["360°", "540°", "720°", "900°"], answer: 1, explanation: "(5 − 2) × 180° = 3 × 180° = 540°." },
+      { question: "4. Berapakah nilai satu sudut pedalaman bagi sebuah heksagon sekata?", options: ["108°", "120°", "135°", "144°"], answer: 1, explanation: "720° ÷ 6 = 120°." },
+      { question: "5. Hitung hasil tambah sudut pedalaman bagi sebuah heptagon sekata.", options: ["720°", "900°", "1,080°", "1,260°"], answer: 1, explanation: "(7 − 2) × 180° = 5 × 180° = 900°." },
+      { question: "6. Dua buah segi empat sama bersisi 7 cm dicantumkan sebelah-menyebelah membentuk segi empat tepat. Hitung perimeter gabungan bentuk itu.", options: ["42 cm", "49 cm", "56 cm", "28 cm"], answer: 0, explanation: "Panjang = 14 cm, lebar = 7 cm → Perimeter = 2(14 + 7) = 42 cm." },
+      { question: "7. Sebidang kad berbentuk segi empat tepat 15 cm × 8 cm dipotong keluar satu penjuru berbentuk segi empat sama 3 cm × 3 cm. Berapakah perimeter baki kad itu?", options: ["40 cm", "46 cm", "52 cm", "43 cm"], answer: 1, explanation: "Potongan di penjuru tidak mengubah jumlah panjang sisi luar: 2(15 + 8) = 46 cm." },
+      { question: "8. Sebuah segi tiga sama kaki dengan tapak 6 cm dan sisi 5 cm dicantumkan pada sisi 6 cm sebuah segi empat sama bersisi 6 cm. Hitung perimeter gabungan.", options: ["28 cm", "34 cm", "30 cm", "22 cm"], answer: 0, explanation: "3 sisi segi empat sama (3 × 6 = 18 cm) + 2 sisi segi tiga (5 + 5 = 10 cm) = 28 cm." },
+      { question: "9. Hitung luas segi tiga bersudut tegak dengan tapak 14 cm dan tinggi 9 cm.", options: ["63 cm²", "126 cm²", "46 cm²", "72 cm²"], answer: 0, explanation: "1/2 × 14 × 9 = 63 cm²." },
+      { question: "10. Gabungan bentuk terdiri daripada segi empat sama bersisi 8 cm dan segi tiga bertapak 8 cm serta tinggi 6 cm. Hitung jumlah luasnya.", options: ["88 cm²", "112 cm²", "64 cm²", "96 cm²"], answer: 0, explanation: "Luas segi empat sama = 64 cm²; Luas segi tiga = 1/2 × 8 × 6 = 24 cm²; Jumlah = 88 cm²." },
+      { question: "11. Sebuah segi empat tepat berukuran 16 cm × 10 cm mempunyai lubang berbentuk segi empat sama bersisi 4 cm di tengahnya. Hitung luas kawasan berlorek.", options: ["144 cm²", "160 cm²", "176 cm²", "156 cm²"], answer: 0, explanation: "160 cm² − 16 cm² = 144 cm²." },
+      { question: "12. Perimeter sebuah segi empat sama ialah 36 cm. Hitung luas segi empat sama itu.", options: ["81 cm²", "72 cm²", "144 cm²", "64 cm²"], answer: 0, explanation: "Sisi = 36 ÷ 4 = 9 cm; Luas = 9 × 9 = 81 cm²." },
+      { question: "13. Hitung isi padu sebuah kubus bersisi 6 cm.", options: ["36 cm³", "108 cm³", "216 cm³", "180 cm³"], answer: 2, explanation: "6 × 6 × 6 = 216 cm³." },
+      { question: "14. Isi padu sebuah kuboid ialah 240 cm³. Jika panjangnya 10 cm dan lebarnya 6 cm, berapakah tingginya?", options: ["3 cm", "4 cm", "5 cm", "6 cm"], answer: 1, explanation: "Tinggi = 240 ÷ (10 × 6) = 240 ÷ 60 = 4 cm." },
+      { question: "15. Dua buah kubus yang sama bersisi 5 cm dicantumkan. Hitung jumlah isi padu gabungan pepejal itu.", options: ["125 cm³", "250 cm³", "375 cm³", "150 cm³"], answer: 1, explanation: "2 × (5 × 5 × 5) = 2 × 125 = 250 cm³." },
+      { question: "16. Gabungan pepejal terdiri daripada kuboid A (10 cm × 4 cm × 5 cm) dan kuboid B (6 cm × 4 cm × 3 cm). Hitung jumlah isi padunya.", options: ["272 cm³", "200 cm³", "72 cm³", "262 cm³"], answer: 0, explanation: "200 cm³ + 72 cm³ = 272 cm³." },
+      { question: "17. Luas tapak sebuah kuboid ialah 45 cm² dan tingginya ialah 7 cm. Hitung isi padu kuboid itu.", options: ["315 cm³", "305 cm³", "325 cm³", "295 cm³"], answer: 0, explanation: "Isi padu = Luas tapak × Tinggi = 45 × 7 = 315 cm³." },
+      { question: "18. Sebuah kotak kuboid berukuran 12 cm × 8 cm × 6 cm diisi penuh dengan kubus kecil bersisi 2 cm. Berapa biji kubus kecil dapat dimuatkan?", options: ["64", "72", "84", "96"], answer: 1, explanation: "Isi padu kotak = 576 cm³; Isi padu 1 kubus = 8 cm³; 576 ÷ 8 = 72 biji." },
+      { question: "19. Pak Ali memagar kebun berbentuk segi empat tepat 25 m × 18 m dengan 2 lapis dawai. Berapakah jumlah panjang dawai diperlukan?", options: ["86 m", "172 m", "450 m", "900 m"], answer: 1, explanation: "Perimeter = 2(25 + 18) = 86 m; 2 lapis = 86 × 2 = 172 m." },
+      { question: "20. Sebuah akuarium berukuran 50 cm × 30 cm × 40 cm diisi air sehingga 3/4 penuh. Hitung isi padu air, dalam cm³, di dalam akuarium itu.", options: ["60,000 cm³", "45,000 cm³", "40,000 cm³", "50,000 cm³"], answer: 1, explanation: "Isi padu penuh = 60,000 cm³; 3/4 × 60,000 = 45,000 cm³." }
+    ]
   }
+ 
+
 
    ];
 
