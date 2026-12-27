@@ -122,7 +122,43 @@ function getVisualSVG(chId, mode, index) {
     { key: "heptagon", sides: 7, name: "Heptagon Sekata" },
     { key: "oktagon", sides: 8, name: "Oktagon Sekata" }
   ];
-  for (const p of polyMap) {
+   for (const p of polyMap) {
+    if (qLower.includes(p.key)) {
+      const cx = 110, cy = 85, r = 56, pts = [], coords = [];
+      for (let i = 0; i < p.sides; i++) {
+        const ang = (Math.PI * 2 * i) / p.sides - Math.PI / 2;
+        const x = +(cx + r * Math.cos(ang)).toFixed(1);
+        const y = +(cy + r * Math.sin(ang)).toFixed(1);
+        pts.push(`${x},${y}`);
+        coords.push({ x, y });
+      }
+
+      let diagLines = "", vertexDots = "", caption = `${p.name} (${p.sides} sisi)`;
+      if (qLower.includes("penjuru")) {
+        for (let i = 0; i < p.sides; i++) {
+          for (let j = i + 2; j < p.sides; j++) {
+            if (i === 0 && j === p.sides - 1) continue;
+            diagLines += `<line x1="${coords[i].x}" y1="${coords[i].y}" x2="${coords[j].x}" y2="${coords[j].y}" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="4,3"/>`;
+          }
+        }
+        coords.forEach(pt => {
+          vertexDots += `<circle cx="${pt.x}" cy="${pt.y}" r="4" fill="#f43f5e" stroke="#f8fafc" stroke-width="1"/>`;
+        });
+        caption = `Titik merah = ${p.sides} bucu | Garis kuning = penjuru di dalam`;
+      }
+
+      return `
+        <div class="visual-box">
+          <svg width="230" height="175" viewBox="0 0 230 175">
+            <polygon points="${pts.join(" ")}" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="2.5"/>
+            ${diagLines}
+            ${vertexDots}
+            <text x="115" y="164" fill="#cbd5e1" font-size="11" text-anchor="middle">${caption}</text>
+          </svg>
+        </div>`;
+    }
+  }
+
     if (qLower.includes(p.key)) {
       const cx = 110, cy = 85, r = 58, pts = [];
       for (let i = 0; i < p.sides; i++) {
