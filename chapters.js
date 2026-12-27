@@ -281,6 +281,7 @@ const CHAPTERS = [
         answer: 2,
         explanation: "35/100 × 200 = 35 × 2 = 70."
       }
+      ],
           quiz: [
       { question: "1. Hitung: 5/8 × 32 =", options: ["15", "20", "24", "25"], answer: 1, explanation: "5 × (32 ÷ 8) = 5 × 4 = 20." },
       { question: "2. Hitung: 3 1/4 × 12 =", options: ["36", "37", "39", "42"], answer: 2, explanation: "13/4 × 12 = 13 × 3 = 39." },
