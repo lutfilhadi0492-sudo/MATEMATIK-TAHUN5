@@ -156,5 +156,154 @@ const CHAPTERS = [
       { question: "19. Kilang A menghasilkan 245,800 kotak jus pada Januari dan meningkat 38,500 kotak pada Februari. Hitung jumlah kotak jus kedua-dua bulan itu.", options: ["284,300", "520,100", "530,100", "491,600"], answer: 2, explanation: "Februari = 284,300; Jumlah = 245,800 + 284,300 = 530,100." },
       { question: "20. Sebanyak 650,000 risalah dicetak; 410,000 diagih ke KL dan bakinya diagih sama banyak ke 15 buah sekolah. Berapa risalah diterima setiap sekolah?", options: ["15,000", "16,000", "18,000", "24,000"], answer: 1, explanation: "Baki = 240,000; Setiap sekolah = 240,000 ÷ 15 = 16,000." }
     ]
+  },
+  {
+    id: "tajuk2",
+    title: "Tajuk 2: Pecahan, Perpuluhan dan Peratus",
+    guided: [
+      {
+        question: "Langkah 1: Hitung 3/4 × 20.",
+        formula: "Darab pengangka dengan nombor bulat, kemudian bahagi dengan penyebut",
+        steps: [
+          "Potong silang 20 dengan penyebut 4: 20 ÷ 4 = 5.",
+          "Darabkan pengangka 3 dengan 5: 3 × 5 = 15.",
+          "Jawapannya ialah 15."
+        ],
+        options: ["12", "15", "16", "60"],
+        answer: 1,
+        explanation: "3/4 × 20 = 3 × 5 = 15."
+      },
+      {
+        question: "Langkah 2: Hitung 2 1/5 × 15.",
+        formula: "Tukar nombor bercampur kepada pecahan tak wajar dahulu: (5 × 2 + 1) / 5 = 11/5",
+        steps: [
+          "Tukarkan 2 1/5 menjadi pecahan tak wajar iaitu 11/5.",
+          "Potong silang 15 dengan penyebut 5: 15 ÷ 5 = 3.",
+          "Darabkan 11 × 3 = 33."
+        ],
+        options: ["30", "31", "33", "35"],
+        answer: 2,
+        explanation: "2 1/5 × 15 = 11/5 × 15 = 11 × 3 = 33."
+      },
+      {
+        question: "Langkah 3: Hitung 2/3 × 4/5.",
+        formula: "Pengangka × Pengangka dan Penyebut × Penyebut",
+        steps: [
+          "Darab pengangka: 2 × 4 = 8.",
+          "Darab penyebut: 3 × 5 = 15.",
+          "Gabungkan menjadi 8/15."
+        ],
+        options: ["6/8", "8/15", "10/12", "8/8"],
+        answer: 1,
+        explanation: "2/3 × 4/5 = (2 × 4)/(3 × 5) = 8/15."
+      },
+      {
+        question: "Langkah 4: Hitung 1 1/2 × 3/4.",
+        formula: "Tukar 1 1/2 menjadi 3/2 sebelum mendarab",
+        steps: [
+          "Tukar 1 1/2 = 3/2.",
+          "Darabkan 3/2 × 3/4 = 9/8.",
+          "Tukarkan pecahan tak wajar 9/8 kepada nombor bercampur: 1 1/8."
+        ],
+        options: ["1 1/4", "1 1/8", "1 3/8", "9/6"],
+        answer: 1,
+        explanation: "3/2 × 3/4 = 9/8 = 1 1/8."
+      },
+      {
+        question: "Langkah 5: Bundarkan 4.687 kepada dua tempat perpuluhan.",
+        formula: "Lihat digit ke-3 selepas titik perpuluhan: 0–4 (kekal) | 5–9 (+1)",
+        steps: [
+          "Digit ke-2 selepas titik ialah 8 (perseratus).",
+          "Digit ke-3 ialah 7 (≥ 5, kategori kaya).",
+          "Tambah 1 pada 8 menjadi 9 → Jawapan: 4.69."
+        ],
+        options: ["4.68", "4.69", "4.70", "4.60"],
+        answer: 1,
+        explanation: "Digit perseribu ialah 7 (≥ 5), maka 4.687 dibundarkan menjadi 4.69."
+      },
+      {
+        question: "Langkah 6: Hitung 14.5 − 6.28.",
+        formula: "Luruskan titik perpuluhan dalam satu lajur tegak dan tambah 0 di belakang",
+        steps: [
+          "Tulis 14.5 sebagai 14.50 supaya sama dua tempat perpuluhan.",
+          "Tolak dari kanan ke kiri: 14.50 − 6.28.",
+          "Jawapannya ialah 8.22."
+        ],
+        options: ["8.22", "8.32", "8.28", "7.22"],
+        answer: 0,
+        explanation: "14.50 − 6.28 = 8.22."
+      },
+      {
+        question: "Langkah 7: Hitung 3.485 × 100.",
+        formula: "Darab 100 = Gerakkan titik perpuluhan 2 langkah ke KANAN",
+        steps: [
+          "Nombor 100 mempunyai 2 sifar.",
+          "Gerakkan titik perpuluhan pada 3.485 sebanyak 2 tempat ke kanan.",
+          "Jawapannya ialah 348.5."
+        ],
+        options: ["34.85", "348.5", "3,485", "0.3485"],
+        answer: 1,
+        explanation: "3.485 × 100 = 348.5."
+      },
+      {
+        question: "Langkah 8: Hitung 45.6 ÷ 100.",
+        formula: "Bahagi 100 = Gerakkan titik perpuluhan 2 langkah ke KIRI",
+        steps: [
+          "Nombor 100 mempunyai 2 sifar.",
+          "Gerakkan titik perpuluhan pada 45.6 sebanyak 2 tempat ke kiri.",
+          "Letak 0 di hadapan titik → Jawapan: 0.456."
+        ],
+        options: ["4.56", "0.456", "0.0456", "4,560"],
+        answer: 1,
+        explanation: "45.6 ÷ 100 = 0.456."
+      },
+      {
+        question: "Langkah 9: Tukarkan 1 3/5 kepada peratus.",
+        formula: "Tukar kepada pecahan tak wajar, kemudian darab dengan 100%",
+        steps: [
+          "Tukarkan 1 3/5 menjadi pecahan tak wajar: 8/5.",
+          "Darabkan dengan 100%: 8/5 × 100%.",
+          "100 ÷ 5 = 20, kemudian 8 × 20% = 160%."
+        ],
+        options: ["135%", "150%", "160%", "175%"],
+        answer: 2,
+        explanation: "1 3/5 = 8/5 × 100% = 160%."
+      },
+      {
+        question: "Langkah 10: Hitung 35% daripada 200.",
+        formula: "Tukar peratus kepada pecahan per 100 dan 'daripada' kepada darab (×)",
+        steps: [
+          "Tulis 35% sebagai 35/100.",
+          "Darabkan dengan 200: 35/100 × 200.",
+          "Potong dua sifar: 35 × 2 = 70."
+        ],
+        options: ["35", "65", "70", "75"],
+        answer: 2,
+        explanation: "35/100 × 200 = 35 × 2 = 70."
+      }
+          quiz: [
+      { question: "1. Hitung: 5/8 × 32 =", options: ["15", "20", "24", "25"], answer: 1, explanation: "5 × (32 ÷ 8) = 5 × 4 = 20." },
+      { question: "2. Hitung: 3 1/4 × 12 =", options: ["36", "37", "39", "42"], answer: 2, explanation: "13/4 × 12 = 13 × 3 = 39." },
+      { question: "3. Hitung: 3/7 × 2/5 =", options: ["5/12", "6/35", "5/35", "6/12"], answer: 1, explanation: "(3 × 2)/(7 × 5) = 6/35." },
+      { question: "4. Hitung 4/9 × 3/8 dalam bentuk termudah.", options: ["12/72", "1/6", "1/4", "2/9"], answer: 1, explanation: "12/72 dibahagi 12 = 1/6." },
+      { question: "5. Hitung: 2 1/3 × 3/4 =", options: ["1 1/4", "1 1/2", "1 3/4", "2 1/4"], answer: 2, explanation: "7/3 × 3/4 = 7/4 = 1 3/4." },
+      { question: "6. Bundarkan 18.496 kepada dua tempat perpuluhan.", options: ["18.49", "18.50", "18.40", "19.00"], answer: 1, explanation: "Digit ke-3 ialah 6 (≥ 5), 49 naik menjadi 50 → 18.50." },
+      { question: "7. Bundarkan 7.0439 kepada tiga tempat perpuluhan.", options: ["7.043", "7.044", "7.040", "7.050"], answer: 1, explanation: "Digit ke-4 ialah 9 (≥ 5), 3 naik menjadi 4 → 7.044." },
+      { question: "8. Hitung: 24.6 + 8.75 − 11.482 =", options: ["21.868", "21.968", "22.868", "20.868"], answer: 0, explanation: "33.35 − 11.482 = 21.868." },
+      { question: "9. Hitung: 6.48 × 7 =", options: ["44.36", "45.36", "45.26", "42.36"], answer: 1, explanation: "6.48 × 7 = 45.36." },
+      { question: "10. Hitung: 0.945 × 1,000 =", options: ["9.45", "94.5", "945", "9,450"], answer: 2, explanation: "Gerak titik 3 tempat ke kanan = 945." },
+      { question: "11. Hitung: 58.4 ÷ 8 =", options: ["7.2", "7.3", "7.4", "6.3"], answer: 1, explanation: "58.4 ÷ 8 = 7.3." },
+      { question: "12. Hitung: 312.5 ÷ 100 =", options: ["31.25", "3.125", "0.3125", "3,125"], answer: 1, explanation: "Gerak titik 2 tempat ke kiri = 3.125." },
+      { question: "13. Tukarkan 2 3/4 kepada peratus.", options: ["234%", "250%", "275%", "280%"], answer: 2, explanation: "11/4 × 100% = 11 × 25% = 275%." },
+      { question: "14. Tukarkan 145% kepada nombor bercampur dalam bentuk termudah.", options: ["1 45/100", "1 9/20", "1 4/5", "1 1/2"], answer: 1, explanation: "145/100 = 1 45/100 = 1 9/20." },
+      { question: "15. Hitung 65% daripada 420.", options: ["263", "273", "283", "253"], answer: 1, explanation: "65/100 × 420 = 273." },
+      { question: "16. Puan Siti membeli 4 1/2 kg tepung dan menggunakan 2/3 daripadanya untuk membuat kek. Berapa kg tepung digunakan?", options: ["2 kg", "2 1/2 kg", "3 kg", "3 1/2 kg"], answer: 2, explanation: "2/3 × 9/2 = 3 kg." },
+      { question: "17. Panjang seutas reben ialah 18.6 m dan dipotong kepada 12 bahagian sama panjang. Berapa m setiap bahagian?", options: ["1.45 m", "1.55 m", "1.65 m", "1.50 m"], answer: 1, explanation: "18.6 ÷ 12 = 1.55 m." },
+      { question: "18. Terdapat 350 orang murid di dewan. 40% ialah lelaki. Hitung bilangan murid perempuan.", options: ["140", "200", "210", "240"], answer: 2, explanation: "Perempuan = 60% × 350 = 210 orang." },
+      { question: "19. Harga asal beg ialah RM 120. Selepas diskaun 15%, berapakah harga baharu beg itu?", options: ["RM 18", "RM 102", "RM 105", "RM 108"], answer: 1, explanation: "Diskaun = RM 18; Harga baharu = RM 120 − RM 18 = RM 102." },
+      { question: "20. Tangki ada 85.5 L air. Sebanyak 28.75 L dan 19.4 L digunakan, kemudian 30.8 L diisi semula. Berapa L air sekarang?", options: ["67.15 L", "68.15 L", "69.15 L", "37.35 L"], answer: 1, explanation: "85.5 − 28.75 − 19.4 + 30.8 = 68.15 L." }
+    ]
   }
-];
+
+    ],
+
