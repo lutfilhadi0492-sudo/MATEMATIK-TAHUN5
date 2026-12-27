@@ -461,9 +461,156 @@ const CHAPTERS = [
       { question: "19. Kedai membeli 15 set sofa dengan kos RM 37,500 dan menjual kesemuanya pada harga RM 2,950 setiap set. Hitung jumlah keuntungan.", options: ["RM 6,750", "RM 44,250", "RM 5,750", "RM 7,750"], answer: 0, explanation: "Jualan = RM 2,950 × 15 = RM 44,250; Untung = RM 44,250 − RM 37,500 = RM 6,750." },
       { question: "20. Aset: simpanan RM 48,500 & kereta RM 65,000. Liabiliti: pinjaman kereta RM 34,200 & kad kredit RM 4,850. Hitung nilai bersih.", options: ["RM 74,450", "RM 79,300", "RM 113,500", "RM 39,050"], answer: 0, explanation: "Aset = RM 113,500; Liabiliti = RM 39,050; Nilai bersih = RM 74,450." }
     ]
+  },
+      {
+    id: "tajuk4",
+    title: "Tajuk 4: Masa dan Waktu",
+    guided: [
+      {
+        question: "Langkah 1: Hitung tempoh masa dari jam 0845 hingga jam 1520 pada hari yang sama.",
+        formula: "Tempoh Masa = Masa Tamat − Masa Mula (1 jam = 60 minit)",
+        steps: [
+          "Susun dalam bentuk lazim Jam dan Minit: 15 jam 20 minit − 8 jam 45 minit.",
+          "20 minit tidak cukup tolak 45 minit; pinjam 1 jam (60 minit) daripada 15 jam → 14 jam 80 minit.",
+          "80 minit − 45 minit = 35 minit; 14 jam − 8 jam = 6 jam → Jawapan: 6 jam 35 minit."
+        ],
+        options: ["6 jam 35 minit", "7 jam 25 minit", "6 jam 75 minit", "7 jam 35 minit"],
+        answer: 0,
+        explanation: "14 jam 80 minit − 8 jam 45 minit = 6 jam 35 minit."
+      },
+      {
+        question: "Langkah 2: Hitung tempoh masa dari pukul 10:30 malam hari Isnin hingga pukul 6:15 pagi hari Selasa.",
+        formula: "Pecahkan pengiraan kepada dua bahagian: Sebelum 12:00 tengah malam + Selepas 12:00 tengah malam",
+        steps: [
+          "Dari 10:30 malam hingga 12:00 tengah malam = 1 jam 30 minit.",
+          "Dari 12:00 tengah malam hingga 6:15 pagi = 6 jam 15 minit.",
+          "Jumlahkan: 1 jam 30 minit + 6 jam 15 minit = 7 jam 45 minit."
+        ],
+        options: ["7 jam 45 minit", "8 jam 15 minit", "6 jam 45 minit", "7 jam 15 minit"],
+        answer: 0,
+        explanation: "1 jam 30 minit + 6 jam 15 minit = 7 jam 45 minit."
+      },
+      {
+        question: "Langkah 3: Hitung bilangan hari dari 14 Mac 2026 hingga 25 Mac 2026 (termasuk kedua-dua tarikh).",
+        formula: "Bilangan Hari = (Tarikh Akhir − Tarikh Mula) + 1 hari",
+        steps: [
+          "Tolakkan tarikh: 25 − 14 = 11 hari.",
+          "Tambah 1 kerana tarikh mula (14 Mac) turut dikira.",
+          "11 + 1 = 12 hari."
+        ],
+        options: ["11 hari", "12 hari", "13 hari", "10 hari"],
+        answer: 1,
+        explanation: "(25 − 14) + 1 = 12 hari."
+      },
+      {
+        question: "Langkah 4: Tukarkan 3/4 jam kepada minit.",
+        formula: "1 jam = 60 minit | Pecahan Jam → Minit: Darab dengan 60",
+        steps: [
+          "Darabkan 3/4 dengan 60 minit.",
+          "Potong silang: 60 ÷ 4 = 15.",
+          "3 × 15 = 45 minit."
+        ],
+        options: ["30 minit", "40 minit", "45 minit", "50 minit"],
+        answer: 2,
+        explanation: "3/4 × 60 minit = 45 minit."
+      },
+      {
+        question: "Langkah 5: Tukarkan 2.5 hari kepada jam.",
+        formula: "1 hari = 24 jam | Perpuluhan Hari → Jam: Darab dengan 24",
+        steps: [
+          "2 hari = 2 × 24 jam = 48 jam.",
+          "0.5 hari (setengah hari) = 0.5 × 24 jam = 12 jam.",
+          "48 jam + 12 jam = 60 jam."
+        ],
+        options: ["50 jam", "54 jam", "60 jam", "62 jam"],
+        answer: 2,
+        explanation: "2.5 × 24 jam = 60 jam."
+      },
+      {
+        question: "Langkah 6: Tukarkan 1 2/3 tahun kepada bulan.",
+        formula: "1 tahun = 12 bulan | Tahun → Bulan: Darab dengan 12",
+        steps: [
+          "Tukarkan 1 2/3 menjadi pecahan tak wajar iaitu 5/3.",
+          "Darabkan 5/3 dengan 12 bulan.",
+          "12 ÷ 3 = 4, kemudian 5 × 4 = 20 bulan."
+        ],
+        options: ["16 bulan", "18 bulan", "20 bulan", "24 bulan"],
+        answer: 2,
+        explanation: "5/3 × 12 bulan = 20 bulan."
+      },
+      {
+        question: "Langkah 7: Tukarkan 3.4 dekad kepada tahun.",
+        formula: "1 dekad = 10 tahun | Dekad → Tahun: Darab dengan 10",
+        steps: [
+          "Darabkan 3.4 dengan 10.",
+          "Gerakkan titik perpuluhan 1 tempat ke kanan.",
+          "Jawapannya ialah 34 tahun."
+        ],
+        options: ["34 tahun", "304 tahun", "3.4 tahun", "43 tahun"],
+        answer: 0,
+        explanation: "3.4 × 10 tahun = 34 tahun."
+      },
+      {
+        question: "Langkah 8: Tukarkan 1 3/4 abad kepada tahun.",
+        formula: "1 abad = 100 tahun | Abad → Tahun: Darab dengan 100",
+        steps: [
+          "1 abad = 100 tahun.",
+          "3/4 abad = 3/4 × 100 = 75 tahun.",
+          "100 + 75 = 175 tahun."
+        ],
+        options: ["134 tahun", "150 tahun", "175 tahun", "180 tahun"],
+        answer: 2,
+        explanation: "1 3/4 × 100 tahun = 175 tahun."
+      },
+      {
+        question: "Langkah 9: Hitung 4 jam 40 minit + 3 jam 35 minit.",
+        formula: "Jika jumlah minit ≥ 60, tolak 60 minit dan tambah 1 pada bahagian jam",
+        steps: [
+          "Tambah minit: 40 minit + 35 minit = 75 minit.",
+          "Tambah jam: 4 jam + 3 jam = 7 jam.",
+          "Tukar 75 minit = 1 jam 15 minit → 7 jam + 1 jam 15 minit = 8 jam 15 minit."
+        ],
+        options: ["7 jam 75 minit", "8 jam 15 minit", "8 jam 25 minit", "7 jam 15 minit"],
+        answer: 1,
+        explanation: "7 jam 75 minit = 8 jam 15 minit."
+      },
+      {
+        question: "Langkah 10: Hitung 3 × (2 dekad 6 tahun).",
+        formula: "1 dekad = 10 tahun | Tukar lebihan 10 tahun menjadi 1 dekad",
+        steps: [
+          "Darab bahagian tahun: 6 tahun × 3 = 18 tahun.",
+          "Darab bahagian dekad: 2 dekad × 3 = 6 dekad.",
+          "Tukar 18 tahun = 1 dekad 8 tahun → 6 dekad + 1 dekad 8 tahun = 7 dekad 8 tahun."
+        ],
+        options: ["6 dekad 18 tahun", "7 dekad 8 tahun", "8 dekad 8 tahun", "7 dekad 6 tahun"],
+        answer: 1,
+        explanation: "6 dekad 18 tahun = 7 dekad 8 tahun."
+      }
+      ],
+          quiz: [
+      { question: "1. Hitung tempoh masa dari jam 0920 hingga jam 1650 pada hari yang sama.", options: ["6 jam 30 minit", "7 jam 30 minit", "7 jam 20 minit", "8 jam 30 minit"], answer: 1, explanation: "16 jam 50 minit − 9 jam 20 minit = 7 jam 30 minit." },
+      { question: "2. Hitung tempoh masa dari pukul 8:40 pagi hingga pukul 2:15 petang.", options: ["5 jam 25 minit", "5 jam 35 minit", "6 jam 35 minit", "6 jam 25 minit"], answer: 1, explanation: "14 jam 15 minit − 8 jam 40 minit = 5 jam 35 minit." },
+      { question: "3. Sebuah bas bertolak pada pukul 11:15 malam hari Jumaat dan tiba pada pukul 5:45 pagi hari Sabtu. Hitung tempoh perjalanan.", options: ["5 jam 30 minit", "6 jam 30 minit", "6 jam 45 minit", "7 jam 30 minit"], answer: 1, explanation: "45 minit (sebelum 12 tgh mlm) + 5 jam 45 minit = 6 jam 30 minit." },
+      { question: "4. Hitung bilangan hari dari 18 April hingga 5 Mei pada tahun yang sama (termasuk kedua-dua tarikh).", options: ["17 hari", "18 hari", "19 hari", "16 hari"], answer: 1, explanation: "April ada 30 hari: (30 − 18 + 1) + 5 = 13 + 5 = 18 hari." },
+      { question: "5. Tukarkan 2/5 jam kepada minit.", options: ["12 minit", "20 minit", "24 minit", "30 minit"], answer: 2, explanation: "2/5 × 60 minit = 24 minit." },
+      { question: "6. Tukarkan 1.75 jam kepada jam dan minit.", options: ["1 jam 75 minit", "1 jam 45 minit", "1 jam 35 minit", "1 jam 50 minit"], answer: 1, explanation: "0.75 × 60 = 45 minit → 1 jam 45 minit." },
+      { question: "7. Tukarkan 1 5/6 hari kepada jam.", options: ["36 jam", "40 jam", "44 jam", "46 jam"], answer: 2, explanation: "11/6 × 24 jam = 11 × 4 = 44 jam." },
+      { question: "8. Tukarkan 0.65 abad kepada tahun.", options: ["6.5 tahun", "65 tahun", "650 tahun", "60.5 tahun"], answer: 1, explanation: "0.65 × 100 tahun = 65 tahun." },
+      { question: "9. Tukarkan 4 1/2 dekad kepada tahun.", options: ["41 tahun", "42 tahun", "45 tahun", "50 tahun"], answer: 2, explanation: "4.5 × 10 tahun = 45 tahun." },
+      { question: "10. Tukarkan 2.25 tahun kepada bulan.", options: ["24 bulan", "25 bulan", "27 bulan", "30 bulan"], answer: 2, explanation: "2.25 × 12 bulan = 27 bulan." },
+      { question: "11. Hitung: 5 jam 45 minit + 2 jam 50 minit =", options: ["7 jam 35 minit", "8 jam 35 minit", "8 jam 25 minit", "7 jam 95 minit"], answer: 1, explanation: "7 jam 95 minit = 8 jam 35 minit." },
+      { question: "12. Hitung: 9 hari 8 jam − 4 hari 19 jam =", options: ["4 hari 13 jam", "5 hari 13 jam", "4 hari 11 jam", "5 hari 11 jam"], answer: 0, explanation: "8 hari 32 jam − 4 hari 19 jam = 4 hari 13 jam." },
+      { question: "13. Hitung: 6 tahun 9 bulan + 4 tahun 7 bulan =", options: ["10 tahun 4 bulan", "11 tahun 4 bulan", "11 tahun 6 bulan", "10 tahun 16 bulan"], answer: 1, explanation: "10 tahun 16 bulan = 11 tahun 4 bulan." },
+      { question: "14. Hitung: 8 dekad 3 tahun − 3 dekad 7 tahun =", options: ["4 dekad 6 tahun", "5 dekad 6 tahun", "4 dekad 4 tahun", "5 dekad 4 tahun"], answer: 0, explanation: "7 dekad 13 tahun − 3 dekad 7 tahun = 4 dekad 6 tahun." },
+      { question: "15. Hitung: 4 × (1 hari 9 jam) =", options: ["4 hari 12 jam", "5 hari 12 jam", "5 hari 6 jam", "6 hari 12 jam"], answer: 1, explanation: "4 hari 36 jam = 5 hari 12 jam." },
+      { question: "16. Hitung: (14 jam 24 minit) ÷ 6 =", options: ["2 jam 14 minit", "2 jam 24 minit", "2 jam 4 minit", "2 jam 34 minit"], answer: 1, explanation: "14 jam ÷ 6 = 2 jam baki 2 jam (120 minit); (120 + 24) ÷ 6 = 24 minit." },
+      { question: "17. Hitung: (13 tahun 4 bulan) ÷ 5 =", options: ["2 tahun 6 bulan", "2 tahun 8 bulan", "2 tahun 4 bulan", "3 tahun 2 bulan"], answer: 1, explanation: "13 tahun ÷ 5 = 2 tahun baki 3 tahun (36 bulan); (36 + 4) ÷ 5 = 8 bulan." },
+      { question: "18. Hitung: 2.5 jam + 45 minit = ________ minit.", options: ["175 minit", "185 minit", "195 minit", "205 minit"], answer: 2, explanation: "2.5 jam = 150 minit; 150 + 45 = 195 minit." },
+      { question: "19. Usia sebuah bangunan bersejarah ialah 1 abad 45 tahun. Usia sebuah jambatan pula 38 tahun lebih muda daripada bangunan itu. Hitung usia jambatan itu.", options: ["1 abad 7 tahun", "1 abad 17 tahun", "97 tahun", "1 abad 83 tahun"], answer: 0, explanation: "145 tahun − 38 tahun = 107 tahun = 1 abad 7 tahun." },
+      { question: "20. Projek pembinaan mengambil masa 3 1/4 tahun dan siap 5 bulan lebih awal daripada jadual. Berapa lama tempoh sebenar projek itu?", options: ["2 tahun 8 bulan", "2 tahun 10 bulan", "3 tahun 8 bulan", "2 tahun 9 bulan"], answer: 1, explanation: "3 1/4 tahun = 39 bulan; 39 − 5 = 34 bulan = 2 tahun 10 bulan." }
+    ]
   }
-
-    ];
+];
 
   
 
