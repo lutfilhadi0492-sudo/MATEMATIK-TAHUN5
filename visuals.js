@@ -228,6 +228,87 @@ function getVisualSVG(chId, mode, index) {
         </div>`;
     }
   }
+  // 8B. CARTA PALANG / PIKTOGRAF / JADUAL (cth. Isnin: 20, Selasa: 35)
+  const pairMatches = [...q.matchAll(/([A-Za-z]+)\s*[:=]\s*(\d+)/g)];
+  if ((qLower.includes("carta palang") || qLower.includes("piktograf") || qLower.includes("jadual")) && pairMatches.length >= 2) {
+    const items = pairMatches.slice(0, 5).map(m => ({ label: m[1], val: parseInt(m[2], 10) }));
+    const maxVal = Math.max(...items.map(i => i.val), 1);
+    const baseY = 135, chartH = 95, colW = 48;
+    const width = 55 + items.length * colW;
+    let bars = "";
+
+    items.forEach((it, idx) => {
+      const h = Math.max(8, (it.val / maxVal) * chartH);
+      const x = 42 + idx * colW;
+      const y = baseY - h;
+      bars += `<rect x="${x}" y="${y}" width="28" height="${h}" rx="4" fill="#38bdf8"/>`;
+      bars += `<text x="${x + 14}" y="${y - 5}" fill="#fde047" font-size="11" font-weight="bold" text-anchor="middle">${it.val}</text>`;
+      bars += `<text x="${x + 14}" y="${baseY + 15}" fill="#cbd5e1" font-size="10" text-anchor="middle">${it.label.slice(0, 6)}</text>`;
+    });
+
+    return `
+      <div class="visual-box">
+        <svg width="${width}" height="165" viewBox="0 0 ${width} 165">
+          <line x1="32" y1="22" x2="32" y2="${baseY}" stroke="#94a3b8" stroke-width="1.5"/>
+          <line x1="32" y1="${baseY}" x2="${width - 15}" y2="${baseY}" stroke="#94a3b8" stroke-width="1.5"/>
+          ${bars}
+        </svg>
+      </div>`;
+  }
+
+  // 8C. KAD DATA UNTUK MOD, MEDIAN, MIN & JULAT
+  if (qLower.includes("mod") || qLower.includes("median") || qLower.includes("min") || qLower.includes("julat")) {
+    const listMatch = q.match(/(\d+(?:\s*,\s*\d+){2,})/);
+    if (listMatch) {
+      const nums = listMatch[1].split(",").map(n => n.trim());
+      const boxW = 36, gap = 8;
+      const width = Math.max(220, nums.length * (boxW + gap) + 20);
+      let cards = "";
+      nums.forEach((n, idx) => {
+        const x = 14 + idx * (boxW + gap);
+        cards += `<rect x="${x}" y="22" width="${boxW}" height="36" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>`;
+        cards += `<text x="${x + boxW / 2}" y="45" fill="#fde047" font-size="14" font-weight="bold" text-anchor="middle">${n}</text>`;
+      });
+      return `
+        <div class="visual-box">
+          <svg width="${width}" height="78" viewBox="0 0 ${width} 78">${cards}</svg>
+          <div class="visual-caption">Set Data (${nums.length} nombor)</div>
+        </div>`;
+    }
+  }
+
+  // 8D. KEBOLEHJADIAN (cth. 5 guli merah dan 3 guli biru)
+  if (qLower.includes("guli") || qLower.includes("bola") || qLower.includes("kebolehjadian")) {
+    const colorMap = [
+      { key: "merah", hex: "#ef4444" }, { key: "biru", hex: "#3b82f6" },
+      { key: "hijau", hex: "#10b981" }, { key: "kuning", hex: "#facc15" },
+      { key: "putih", hex: "#f8fafc" }
+    ];
+    let balls = [];
+    for (const c of colorMap) {
+      const m = qLower.match(new RegExp(`(\\d+)\\s+(?:biji\\s+)?(?:guli|bola)\\s+${c.key}`));
+      if (m) {
+        const count = Math.min(parseInt(m[1], 10), 12);
+        for (let i = 0; i < count; i++) balls.push(c.hex);
+      }
+    }
+    if (balls.length > 0) {
+      let circles = "";
+      balls.forEach((hex, idx) => {
+        const col = idx % 8, row = Math.floor(idx / 8);
+        circles += `<circle cx="${35 + col * 28}" cy="${30 + row * 28}" r="10" fill="${hex}" stroke="#0f172a" stroke-width="1.5"/>`;
+      });
+      const h = 55 + Math.floor((balls.length - 1) / 8) * 28;
+      return `
+        <div class="visual-box">
+          <svg width="265" height="${h}" viewBox="0 0 265 ${h}">
+            <rect x="15" y="10" width="235" height="${h - 20}" rx="12" fill="rgba(30,41,59,0.6)" stroke="#475569" stroke-width="1.5"/>
+            ${circles}
+          </svg>
+          <div class="visual-caption">Bilangan Objek dalam Bekas (${balls.length} biji)</div>
+        </div>`;
+    }
+  }
 
   return "";
 }
