@@ -1,4 +1,4 @@
-// visuals.js — Penjana Rajah SVG Dinamik Mengikut Soalan Sebenar (Tahun 5)
+// visuals.js — Penjana Rajah & Carta SVG Dinamik (Tahun 5: Tajuk 6, 7 & 8)
 
 function getVisualSVG(chId, mode, index) {
   if (typeof CHAPTERS === "undefined") return "";
@@ -12,44 +12,31 @@ function getVisualSVG(chId, mode, index) {
   const q = item.question;
   const qLower = q.toLowerCase();
 
-  // 1. KES DUA TITIK KOORDINAT: cth. A(2, 3) ke titik B(7, 8)
+  // ================= TAJUK 7: KOORDINAT & NISBAH =================
   const coordMatches = [...q.matchAll(/([A-Z])?\s*\(\s*(\d+)\s*,\s*(\d+)\s*\)/g)];
   if (coordMatches.length >= 2) {
     const label1 = coordMatches[0][1] || "A";
-    const x1 = parseInt(coordMatches[0][2], 10);
-    const y1 = parseInt(coordMatches[0][3], 10);
-
+    const x1 = parseInt(coordMatches[0][2], 10), y1 = parseInt(coordMatches[0][3], 10);
     const label2 = coordMatches[1][1] || "B";
-    const x2 = parseInt(coordMatches[1][2], 10);
-    const y2 = parseInt(coordMatches[1][3], 10);
+    const x2 = parseInt(coordMatches[1][2], 10), y2 = parseInt(coordMatches[1][3], 10);
 
     const maxGrid = Math.max(x1, y1, x2, y2, 5) + 1;
     const step = Math.floor(190 / maxGrid);
-    const ox = 42;
-    const oy = 25 + maxGrid * step;
-    const width = ox + maxGrid * step + 55;
-    const height = oy + 38;
+    const ox = 42, oy = 25 + maxGrid * step;
+    const width = ox + maxGrid * step + 55, height = oy + 38;
 
     let grid = "";
     for (let i = 0; i <= maxGrid; i++) {
-      const gx = ox + i * step;
-      const gy = oy - i * step;
+      const gx = ox + i * step, gy = oy - i * step;
       grid += `<line x1="${gx}" y1="25" x2="${gx}" y2="${oy}" stroke="#334155" stroke-width="1"/>`;
       grid += `<line x1="${ox}" y1="${gy}" x2="${ox + maxGrid * step}" y2="${gy}" stroke="#334155" stroke-width="1"/>`;
       grid += `<text x="${gx}" y="${oy + 15}" fill="#94a3b8" font-size="10" text-anchor="middle">${i}</text>`;
-      if (i > 0) {
-        grid += `<text x="${ox - 8}" y="${gy + 3}" fill="#94a3b8" font-size="10" text-anchor="end">${i}</text>`;
-      }
+      if (i > 0) grid += `<text x="${ox - 8}" y="${gy + 3}" fill="#94a3b8" font-size="10" text-anchor="end">${i}</text>`;
     }
 
-    const px1 = ox + x1 * step;
-    const py1 = oy - y1 * step;
-    const px2 = ox + x2 * step;
-    const py2 = oy - y2 * step;
-    const dx = Math.abs(x2 - x1);
-    const dy = Math.abs(y2 - y1);
-    const midX = (px1 + px2) / 2;
-    const midY = (py1 + py2) / 2;
+    const px1 = ox + x1 * step, py1 = oy - y1 * step;
+    const px2 = ox + x2 * step, py2 = oy - y2 * step;
+    const dx = Math.abs(x2 - x1), dy = Math.abs(y2 - y1);
 
     return `
       <div class="visual-box">
@@ -61,8 +48,8 @@ function getVisualSVG(chId, mode, index) {
           <text x="${ox}" y="13" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">y</text>
           <line x1="${px1}" y1="${py1}" x2="${px2}" y2="${py1}" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="5,3"/>
           <line x1="${px2}" y1="${py1}" x2="${px2}" y2="${py2}" stroke="#10b981" stroke-width="2.5" stroke-dasharray="5,3"/>
-          ${dx > 0 ? `<text x="${midX}" y="${py1 + 14}" fill="#fbbf24" font-size="11" font-weight="bold" text-anchor="middle">Mengufuk: ${dx}</text>` : ""}
-          ${dy > 0 ? `<text x="${px2 + 7}" y="${midY + 4}" fill="#34d399" font-size="11" font-weight="bold" text-anchor="start">Mencancang: ${dy}</text>` : ""}
+          ${dx > 0 ? `<text x="${(px1 + px2) / 2}" y="${py1 + 14}" fill="#fbbf24" font-size="11" font-weight="bold" text-anchor="middle">Mengufuk: ${dx}</text>` : ""}
+          ${dy > 0 ? `<text x="${px2 + 7}" y="${(py1 + py2) / 2 + 4}" fill="#34d399" font-size="11" font-weight="bold">Mencancang: ${dy}</text>` : ""}
           <circle cx="${px1}" cy="${py1}" r="5" fill="#38bdf8"/>
           <text x="${px1 - 6}" y="${py1 - 8}" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="end">${label1}(${x1},${y1})</text>
           <circle cx="${px2}" cy="${py2}" r="5.5" fill="#f43f5e"/>
@@ -71,31 +58,24 @@ function getVisualSVG(chId, mode, index) {
         <div class="visual-caption">Dari ${label1}(${x1}, ${y1}) → ${dx} unit mengufuk, ${dy} unit mencancang ke ${label2}(${x2}, ${y2})</div>
       </div>`;
   }
-  // 2. KES SATU TITIK KOORDINAT: cth. P(3, 4)
   if (coordMatches.length === 1) {
     const label = coordMatches[0][1] || "P";
-    const tx = parseInt(coordMatches[0][2], 10);
-    const ty = parseInt(coordMatches[0][3], 10);
+    const tx = parseInt(coordMatches[0][2], 10), ty = parseInt(coordMatches[0][3], 10);
     const maxGrid = Math.max(tx, ty, 5) + 1;
     const step = Math.floor(175 / maxGrid);
-    const ox = 40;
-    const oy = 25 + maxGrid * step;
-    const width = ox + maxGrid * step + 35;
-    const height = oy + 32;
+    const ox = 40, oy = 25 + maxGrid * step;
+    const width = ox + maxGrid * step + 35, height = oy + 32;
 
     let grid = "";
     for (let i = 0; i <= maxGrid; i++) {
-      const gx = ox + i * step;
-      const gy = oy - i * step;
+      const gx = ox + i * step, gy = oy - i * step;
       grid += `<line x1="${gx}" y1="25" x2="${gx}" y2="${oy}" stroke="#334155" stroke-width="1"/>`;
       grid += `<line x1="${ox}" y1="${gy}" x2="${ox + maxGrid * step}" y2="${gy}" stroke="#334155" stroke-width="1"/>`;
       grid += `<text x="${gx}" y="${oy + 14}" fill="#94a3b8" font-size="10" text-anchor="middle">${i}</text>`;
       if (i > 0) grid += `<text x="${ox - 8}" y="${gy + 3}" fill="#94a3b8" font-size="10" text-anchor="end">${i}</text>`;
     }
 
-    const px = ox + tx * step;
-    const py = oy - ty * step;
-
+    const px = ox + tx * step, py = oy - ty * step;
     return `
       <div class="visual-box">
         <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">
@@ -113,19 +93,13 @@ function getVisualSVG(chId, mode, index) {
       </div>`;
   }
 
-  // 3. KES NISBAH: cth. 2 : 5
   const ratioMatch = q.match(/(\d+)\s*:\s*(\d+)/);
   if (qLower.includes("nisbah") && ratioMatch) {
-    const a = parseInt(ratioMatch[1], 10);
-    const b = parseInt(ratioMatch[2], 10);
+    const a = parseInt(ratioMatch[1], 10), b = parseInt(ratioMatch[2], 10);
     if (a <= 10 && b <= 10) {
       let dotsA = "", dotsB = "";
-      for (let i = 0; i < a; i++) {
-        dotsA += `<circle cx="${25 + (i % 5) * 24}" cy="${35 + Math.floor(i / 5) * 24}" r="9" fill="#38bdf8"/>`;
-      }
-      for (let i = 0; i < b; i++) {
-        dotsB += `<circle cx="${175 + (i % 5) * 24}" cy="${35 + Math.floor(i / 5) * 24}" r="9" fill="#10b981"/>`;
-      }
+      for (let i = 0; i < a; i++) dotsA += `<circle cx="${25 + (i % 5) * 24}" cy="${35 + Math.floor(i / 5) * 24}" r="9" fill="#38bdf8"/>`;
+      for (let i = 0; i < b; i++) dotsB += `<circle cx="${175 + (i % 5) * 24}" cy="${35 + Math.floor(i / 5) * 24}" r="9" fill="#10b981"/>`;
       return `
         <div class="visual-box">
           <svg width="310" height="95" viewBox="0 0 310 95">
@@ -135,12 +109,11 @@ function getVisualSVG(chId, mode, index) {
             <text x="75" y="84" fill="#cbd5e1" font-size="11" text-anchor="middle">${a} bahagian</text>
             <text x="225" y="84" fill="#cbd5e1" font-size="11" text-anchor="middle">${b} bahagian</text>
           </svg>
-          <div class="visual-caption">Perwakilan Nisbah ${a} : ${b}</div>
         </div>`;
     }
   }
 
-  // 4. KES POLIGON SEKATA (Tajuk 6)
+  // ================= TAJUK 6: POLIGON & BENTUK 2D/3D =================
   const polyMap = [
     { key: "segi tiga", sides: 3, name: "Segi Tiga Sama Sisi" },
     { key: "segi empat sama", sides: 4, name: "Segi Empat Sama" },
@@ -151,8 +124,7 @@ function getVisualSVG(chId, mode, index) {
   ];
   for (const p of polyMap) {
     if (qLower.includes(p.key)) {
-      const cx = 110, cy = 85, r = 58;
-      const pts = [];
+      const cx = 110, cy = 85, r = 58, pts = [];
       for (let i = 0; i < p.sides; i++) {
         const ang = (Math.PI * 2 * i) / p.sides - Math.PI / 2;
         pts.push(`${(cx + r * Math.cos(ang)).toFixed(1)},${(cy + r * Math.sin(ang)).toFixed(1)}`);
@@ -167,22 +139,19 @@ function getVisualSVG(chId, mode, index) {
     }
   }
 
-  // 5. KES SEGI EMPAT TEPAT / KUBOID
   const cmMatches = [...q.matchAll(/(\d+(?:\.\d+)?)\s*(cm|m)\b/gi)];
   if ((qLower.includes("perimeter") || qLower.includes("luas") || qLower.includes("segi empat")) && cmMatches.length >= 2) {
-    const v1 = cmMatches[0][1], u1 = cmMatches[0][2];
-    const v2 = cmMatches[1][1], u2 = cmMatches[1][2];
+    const v1 = cmMatches[0][1], u1 = cmMatches[0][2], v2 = cmMatches[1][1], u2 = cmMatches[1][2];
     return `
       <div class="visual-box">
         <svg width="250" height="150" viewBox="0 0 250 150">
           <rect x="45" y="30" width="145" height="80" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="2.5"/>
           <text x="117" y="21" fill="#fde047" font-size="12" font-weight="bold" text-anchor="middle">${v1} ${u1}</text>
-          <text x="198" y="74" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="start">${v2} ${u2}</text>
+          <text x="198" y="74" fill="#38bdf8" font-size="12" font-weight="bold">${v2} ${u2}</text>
           <text x="117" y="134" fill="#94a3b8" font-size="11" text-anchor="middle">Segi Empat (${v1} ${u1} × ${v2} ${u2})</text>
         </svg>
       </div>`;
   }
-
   if ((qLower.includes("isi padu") || qLower.includes("kuboid") || qLower.includes("kubus")) && cmMatches.length >= 1) {
     const p = cmMatches[0][1] + " " + cmMatches[0][2];
     const l = cmMatches[1] ? cmMatches[1][1] + " " + cmMatches[1][2] : p;
@@ -198,6 +167,66 @@ function getVisualSVG(chId, mode, index) {
           <text x="182" y="70" fill="#34d399" font-size="11" font-weight="bold">${t}</text>
         </svg>
       </div>`;
+  }
+
+  // ================= TAJUK 8: CARTA PAI, CARTA PALANG, DATA & GULI =================
+  if (qLower.includes("carta pai")) {
+    const pctMatches = [...q.matchAll(/([A-Za-z]+)\s*\(\s*(\d+)\s*%\s*\)/g)];
+    if (pctMatches.length >= 2) {
+      const colors = ["#38bdf8", "#10b981", "#f59e0b", "#f43f5e", "#a855f7"];
+      let slices = [];
+      let totalPct = 0;
+
+      pctMatches.forEach((m, idx) => {
+        const val = parseInt(m[2], 10);
+        totalPct += val;
+        slices.push({ label: m[1], pct: val, display: `${m[1]} (${val}%)`, color: colors[idx % colors.length] });
+      });
+
+      if (totalPct < 100) {
+        const remMatch = q.match(/selebihnya\s+([A-Za-z]+)/i);
+        const remLabel = remMatch ? remMatch[1] : "Lain";
+        const remVal = 100 - totalPct;
+        slices.push({ label: remLabel, pct: remVal, display: `${remLabel} (?%)`, color: colors[slices.length % colors.length] });
+      }
+
+      const cx = 85, cy = 85, r = 64;
+      let startAngle = -Math.PI / 2;
+      let paths = "", legend = "";
+
+      slices.forEach((s, idx) => {
+        const sliceAngle = (s.pct / 100) * Math.PI * 2;
+        const endAngle = startAngle + sliceAngle;
+        const x1 = (cx + r * Math.cos(startAngle)).toFixed(1);
+        const y1 = (cy + r * Math.sin(startAngle)).toFixed(1);
+        const x2 = (cx + r * Math.cos(endAngle)).toFixed(1);
+        const y2 = (cy + r * Math.sin(endAngle)).toFixed(1);
+        const largeArc = s.pct > 50 ? 1 : 0;
+
+        paths += `<path d="M ${cx} ${cy} L ${x1} ${y1} A ${r} ${r} 0 ${largeArc} 1 ${x2} ${y2} Z" fill="${s.color}" stroke="#0f172a" stroke-width="2"/>`;
+
+        const midAng = startAngle + sliceAngle / 2;
+        const lx = (cx + r * 0.6 * Math.cos(midAng)).toFixed(1);
+        const ly = (cy + r * 0.6 * Math.sin(midAng)).toFixed(1);
+        if (s.pct >= 10) {
+          paths += `<text x="${lx}" y="${ly}" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle">${s.label}</text>`;
+        }
+
+        const legY = 35 + idx * 26;
+        legend += `<rect x="172" y="${legY - 10}" width="13" height="13" rx="3" fill="${s.color}"/>`;
+        legend += `<text x="192" y="${legY}" fill="#f8fafc" font-size="12" font-weight="600">${s.display}</text>`;
+        startAngle = endAngle;
+      });
+
+      const totalMatch = q.match(/(\d+)\s*(?:orang|murid|buah|biji|ekor|item)/i);
+      const caption = totalMatch ? `Jumlah Keseluruhan = ${totalMatch[1]} (100%)` : "Carta Pai (Jumlah = 100%)";
+
+      return `
+        <div class="visual-box">
+          <svg width="310" height="170" viewBox="0 0 310 170">${paths}${legend}</svg>
+          <div class="visual-caption">${caption}</div>
+        </div>`;
+    }
   }
 
   return "";
