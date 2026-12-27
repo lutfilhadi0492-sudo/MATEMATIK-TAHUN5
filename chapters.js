@@ -609,8 +609,159 @@ const CHAPTERS = [
       { question: "19. Usia sebuah bangunan bersejarah ialah 1 abad 45 tahun. Usia sebuah jambatan pula 38 tahun lebih muda daripada bangunan itu. Hitung usia jambatan itu.", options: ["1 abad 7 tahun", "1 abad 17 tahun", "97 tahun", "1 abad 83 tahun"], answer: 0, explanation: "145 tahun − 38 tahun = 107 tahun = 1 abad 7 tahun." },
       { question: "20. Projek pembinaan mengambil masa 3 1/4 tahun dan siap 5 bulan lebih awal daripada jadual. Berapa lama tempoh sebenar projek itu?", options: ["2 tahun 8 bulan", "2 tahun 10 bulan", "3 tahun 8 bulan", "2 tahun 9 bulan"], answer: 1, explanation: "3 1/4 tahun = 39 bulan; 39 − 5 = 34 bulan = 2 tahun 10 bulan." }
     ]
+  },
+  {
+    id: "tajuk5",
+    title: "Tajuk 5: Panjang, Jisim dan Isi Padu Cecair",
+    guided: [
+      {
+        question: "Langkah 1: Tukarkan 3.8 cm kepada mm.",
+        formula: "1 cm = 10 mm | cm → mm: Darab 10 (gerak titik 1 tempat ke kanan)",
+        steps: [
+          "Darabkan 3.8 dengan 10.",
+          "Gerakkan titik perpuluhan 1 langkah ke kanan.",
+          "Jawapannya ialah 38 mm."
+        ],
+        options: ["0.38 mm", "38 mm", "380 mm", "3,800 mm"],
+        answer: 1,
+        explanation: "3.8 cm × 10 = 38 mm."
+      },
+      {
+        question: "Langkah 2: Tukarkan 2 3/4 m kepada cm.",
+        formula: "1 m = 100 cm | m → cm: Darab 100",
+        steps: [
+          "2 m = 2 × 100 cm = 200 cm.",
+          "3/4 m = 3/4 × 100 cm = 75 cm.",
+          "200 cm + 75 cm = 275 cm."
+        ],
+        options: ["234 cm", "250 cm", "275 cm", "280 cm"],
+        answer: 2,
+        explanation: "2 3/4 × 100 cm = 275 cm."
+      },
+      {
+        question: "Langkah 3: Tukarkan 4,650 m kepada km dalam bentuk perpuluhan.",
+        formula: "1 km = 1,000 m | m → km: Bahagi 1,000 (gerak titik 3 tempat ke kiri)",
+        steps: [
+          "Bahagi 4,650 dengan 1,000.",
+          "Gerakkan titik perpuluhan 3 langkah ke kiri: 4.650.",
+          "Sifar di hujung boleh digugurkan → Jawapan: 4.65 km."
+        ],
+        options: ["46.5 km", "4.65 km", "0.465 km", "4.065 km"],
+        answer: 1,
+        explanation: "4,650 m ÷ 1,000 = 4.65 km."
+      },
+      {
+        question: "Langkah 4: Hitung 4.2 km + 1 3/5 km dalam unit m.",
+        formula: "Tukarkan semua ukuran kepada unit meter (m) terlebih dahulu sebelum menambah",
+        steps: [
+          "4.2 km = 4.2 × 1,000 m = 4,200 m.",
+          "1 3/5 km = 8/5 × 1,000 m = 1,600 m.",
+          "4,200 m + 1,600 m = 5,800 m."
+        ],
+        options: ["5,500 m", "5,800 m", "5,600 m", "6,800 m"],
+        answer: 1,
+        explanation: "4,200 m + 1,600 m = 5,800 m."
+      },
+      {
+        question: "Langkah 5: Tukarkan 6.08 kg kepada g.",
+        formula: "1 kg = 1,000 g | kg → g: Darab 1,000 (gerak titik 3 tempat ke kanan)",
+        steps: [
+          "Darabkan 6.08 dengan 1,000.",
+          "Gerakkan titik perpuluhan 3 langkah ke kanan (tambah satu sifar di belakang).",
+          "Jawapannya ialah 6,080 g."
+        ],
+        options: ["608 g", "6,080 g", "6,800 g", "60,800 g"],
+        answer: 1,
+        explanation: "6.08 kg × 1,000 = 6,080 g."
+      },
+      {
+        question: "Langkah 6: Tukarkan 3,500 g kepada kg dalam nombor bercampur termudah.",
+        formula: "1 kg = 1,000 g | g → kg: Bahagi 1,000",
+        steps: [
+          "3,500 g ÷ 1,000 = 3 500/1000 kg.",
+          "Permudahkan pecahan 500/1000 dengan membahagi 500 → 1/2.",
+          "Jawapannya ialah 3 1/2 kg."
+        ],
+        options: ["3 1/5 kg", "3 1/2 kg", "3 1/4 kg", "3 3/4 kg"],
+        answer: 1,
+        explanation: "3,500 g = 3 500/1000 kg = 3 1/2 kg."
+      },
+      {
+        question: "Langkah 7: Hitung 5 × 1.45 kg dalam unit g.",
+        formula: "Darab seperti biasa dahulu, kemudian tukarkan kg kepada g (× 1,000)",
+        steps: [
+          "1.45 kg × 5 = 7.25 kg.",
+          "Tukarkan 7.25 kg kepada g: 7.25 × 1,000.",
+          "Jawapannya ialah 7,250 g."
+        ],
+        options: ["725 g", "7,025 g", "7,250 g", "7,500 g"],
+        answer: 2,
+        explanation: "5 × 1.45 kg = 7.25 kg = 7,250 g."
+      },
+      {
+        question: "Langkah 8: Tukarkan 4 2/5 liter kepada ml.",
+        formula: "1 liter = 1,000 ml | liter → ml: Darab 1,000",
+        steps: [
+          "4 liter = 4,000 ml.",
+          "2/5 liter = 2/5 × 1,000 ml = 400 ml.",
+          "4,000 ml + 400 ml = 4,400 ml."
+        ],
+        options: ["4,200 ml", "4,250 ml", "4,400 ml", "4,500 ml"],
+        answer: 2,
+        explanation: "4 2/5 × 1,000 ml = 4,400 ml."
+      },
+      {
+        question: "Langkah 9: Hitung 9.6 liter ÷ 8 dalam unit ml.",
+        formula: "Bahagi dahulu dalam liter atau tukar kepada ml (9,600 ml) sebelum membahagi",
+        steps: [
+          "Tukarkan 9.6 liter kepada ml: 9.6 × 1,000 = 9,600 ml.",
+          "Bahagikan dengan 8: 9,600 ml ÷ 8.",
+          "Jawapannya ialah 1,200 ml."
+        ],
+        options: ["120 ml", "1,200 ml", "1,020 ml", "1,400 ml"],
+        answer: 1,
+        explanation: "9,600 ml ÷ 8 = 1,200 ml."
+      },
+      {
+        question: "Langkah 10: Hitung 6.5 liter − 2,850 ml + 1 1/4 liter dalam unit liter.",
+        formula: "Samakan semua unit kepada liter (1,000 ml = 1 liter)",
+        steps: [
+          "2,850 ml ÷ 1,000 = 2.85 liter.",
+          "1 1/4 liter = 1.25 liter.",
+          "6.5 − 2.85 + 1.25 = 4.9 liter."
+        ],
+        options: ["4.8 liter", "4.9 liter", "5.1 liter", "4.6 liter"],
+        answer: 1,
+        explanation: "6.5 − 2.85 + 1.25 = 4.9 liter."
+      }
+       ],
+          quiz: [
+      { question: "1. Tukarkan 7.4 cm kepada mm.", options: ["0.74 mm", "74 mm", "740 mm", "704 mm"], answer: 1, explanation: "7.4 × 10 = 74 mm." },
+      { question: "2. Tukarkan 4 1/2 m kepada cm.", options: ["412 cm", "420 cm", "450 cm", "405 cm"], answer: 2, explanation: "4.5 × 100 = 450 cm." },
+      { question: "3. Tukarkan 8,250 m kepada km.", options: ["82.5 km", "8.25 km", "0.825 km", "8.025 km"], answer: 1, explanation: "8,250 ÷ 1,000 = 8.25 km." },
+      { question: "4. Hitung: 3.6 km + 2 1/4 km = ________ m.", options: ["5,750 m", "5,850 m", "5,650 m", "6,850 m"], answer: 1, explanation: "3,600 m + 2,250 m = 5,850 m." },
+      { question: "5. Hitung: 9 m − 345 cm = ________ cm.", options: ["555 cm", "655 cm", "565 cm", "545 cm"], answer: 0, explanation: "900 cm − 345 cm = 555 cm." },
+      { question: "6. Hitung: 6 × 2.35 km = ________ km.", options: ["12.1 km", "14.1 km", "14.01 km", "13.1 km"], answer: 1, explanation: "6 × 2.35 = 14.1 km." },
+      { question: "7. Hitung: 18.4 m ÷ 8 = ________ cm.", options: ["23 cm", "230 cm", "203 cm", "2,300 cm"], answer: 1, explanation: "18.4 m = 1,840 cm; 1,840 ÷ 8 = 230 cm." },
+      { question: "8. Tukarkan 4.09 kg kepada g.", options: ["409 g", "4,090 g", "4,900 g", "40,900 g"], answer: 1, explanation: "4.09 × 1,000 = 4,090 g." },
+      { question: "9. Tukarkan 6,750 g kepada kg dalam nombor bercampur.", options: ["6 1/4 kg", "6 1/2 kg", "6 3/4 kg", "6 3/5 kg"], answer: 2, explanation: "6,750/1,000 = 6 3/4 kg." },
+      { question: "10. Hitung: 5 1/5 kg + 2,450 g = ________ kg.", options: ["7.45 kg", "7.65 kg", "7.55 kg", "8.65 kg"], answer: 1, explanation: "5.2 kg + 2.45 kg = 7.65 kg." },
+      { question: "11. Hitung: 8.4 kg − 3 3/4 kg = ________ g.", options: ["4,650 g", "4,750 g", "5,650 g", "4,550 g"], answer: 0, explanation: "8,400 g − 3,750 g = 4,650 g." },
+      { question: "12. Hitung: 9 × 1 2/5 kg = ________ kg.", options: ["11.6 kg", "12.6 kg", "12.4 kg", "13.6 kg"], answer: 1, explanation: "9 × 1.4 kg = 12.6 kg." },
+      { question: "13. Hitung: 15.6 kg ÷ 12 = ________ g.", options: ["130 g", "1,200 g", "1,300 g", "1,400 g"], answer: 2, explanation: "15,600 g ÷ 12 = 1,300 g." },
+      { question: "14. Tukarkan 3 3/10 liter kepada ml.", options: ["330 ml", "3,030 ml", "3,300 ml", "3,500 ml"], answer: 2, explanation: "3.3 × 1,000 = 3,300 ml." },
+      { question: "15. Tukarkan 5,800 ml kepada liter dalam nombor bercampur.", options: ["5 4/5 liter", "5 3/5 liter", "5 2/5 liter", "5 1/2 liter"], answer: 0, explanation: "5,800/1,000 = 5 8/10 = 5 4/5 liter." },
+      { question: "16. Hitung: 7.2 liter − 3,650 ml = ________ ml.", options: ["3,550 ml", "3,650 ml", "4,550 ml", "3,450 ml"], answer: 0, explanation: "7,200 ml − 3,650 ml = 3,550 ml." },
+      { question: "17. Hitung: 4 × 2 3/4 liter = ________ liter.", options: ["10 liter", "11 liter", "12 liter", "9 liter"], answer: 1, explanation: "4 × 11/4 = 11 liter." },
+      { question: "18. Hitung: 14.4 liter ÷ 9 = ________ ml.", options: ["160 ml", "1,400 ml", "1,600 ml", "1,800 ml"], answer: 2, explanation: "14,400 ml ÷ 9 = 1,600 ml." },
+      { question: "19. Jisim 6 kampit beras yang sama ialah 31.5 kg. Berapakah jisim, dalam g, bagi 2 kampit beras itu?", options: ["5,250 g", "10,500 g", "10,250 g", "15,750 g"], answer: 1, explanation: "1 kampit = 31.5 ÷ 6 = 5.25 kg; 2 kampit = 10.5 kg = 10,500 g." },
+      { question: "20. Sebotol jus mengandungi 2.4 liter. Air itu dituang sama banyak ke dalam 8 gelas. Berapa ml jus dalam setiap gelas?", options: ["30 ml", "250 ml", "300 ml", "350 ml"], answer: 2, explanation: "2,400 ml ÷ 8 = 300 ml." }
+    ]
   }
-];
+
+   ];
+
+
 
   
 
