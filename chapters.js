@@ -910,7 +910,162 @@ const CHAPTERS = [
       { question: "19. Pak Ali memagar kebun berbentuk segi empat tepat 25 m × 18 m dengan 2 lapis dawai. Berapakah jumlah panjang dawai diperlukan?", options: ["86 m", "172 m", "450 m", "900 m"], answer: 1, explanation: "Perimeter = 2(25 + 18) = 86 m; 2 lapis = 86 × 2 = 172 m." },
       { question: "20. Sebuah akuarium berukuran 50 cm × 30 cm × 40 cm diisi air sehingga 3/4 penuh. Hitung isi padu air, dalam cm³, di dalam akuarium itu.", options: ["60,000 cm³", "45,000 cm³", "40,000 cm³", "50,000 cm³"], answer: 1, explanation: "Isi padu penuh = 60,000 cm³; 3/4 × 60,000 = 45,000 cm³." }
     ]
+  },
+      {
+    id: "tajuk7",
+    title: "Tajuk 7: Koordinat, Nisbah dan Kadaran",
+    guided: [
+      {
+        question: "Langkah 1: Nyatakan koordinat bagi titik P yang berada 4 unit ke kanan dari asalan dan 6 unit ke atas.",
+        formula: "Koordinat = (x, y) → Baca paksi mengufuk (x) dahulu, kemudian paksi mencancang (y)",
+        steps: [
+          "Paksi mengufuk (x) = 4 unit ke kanan.",
+          "Paksi mencancang (y) = 6 unit ke atas.",
+          "Gabungkan dalam kurungan: (4, 6)."
+        ],
+        options: ["(6, 4)", "(4, 6)", "(4, 0)", "(0, 6)"],
+        answer: 1,
+        explanation: "Koordinat ditulis sebagai (x, y), maka jawapannya ialah (4, 6)."
+      },
+      {
+        question: "Langkah 2: Hitung jarak mengufuk dan jarak mencancang dari titik A(2, 3) ke titik B(7, 8).",
+        formula: "Jarak Mengufuk = x₂ − x₁ | Jarak Mencancang = y₂ − y₁",
+        steps: [
+          "Jarak mengufuk (paksi-x): 7 − 2 = 5 unit.",
+          "Jarak mencancang (paksi-y): 8 − 3 = 5 unit.",
+          "Jarak ialah 5 unit mengufuk dan 5 unit mencancang."
+        ],
+        options: [
+          "5 unit mengufuk, 5 unit mencancang",
+          "4 unit mengufuk, 6 unit mencancang",
+          "9 unit mengufuk, 11 unit mencancang",
+          "5 unit mengufuk, 6 unit mencancang"
+        ],
+        answer: 0,
+        explanation: "Jarak mengufuk = 7 − 2 = 5 unit; Jarak mencancang = 8 − 3 = 5 unit."
+      },
+      {
+        question: "Langkah 3: Titik K berada pada koordinat (3, 2). Jika ia bergerak 4 unit ke kanan dan 5 unit ke atas, apakah koordinat baharunya?",
+        formula: "Ke kanan = Tambah pada x (+) | Ke atas = Tambah pada y (+)",
+        steps: [
+          "Koordinat x baharu: 3 + 4 = 7.",
+          "Koordinat y baharu: 2 + 5 = 7.",
+          "Koordinat baharu titik K ialah (7, 7)."
+        ],
+        options: ["(7, 7)", "(8, 6)", "(7, 5)", "(6, 7)"],
+        answer: 0,
+        explanation: "(3 + 4, 2 + 5) = (7, 7)."
+      },
+      {
+        question: "Langkah 4: Nyatakan nisbah bilangan 1 biji epal kepada 4 biji oren.",
+        formula: "Nisbah ditulis menggunakan tanda titik bertindih (:) tanpa sebarang unit",
+        steps: [
+          "Kuantiti pertama (epal) = 1.",
+          "Kuantiti kedua (oren) = 4.",
+          "Nisbah epal kepada oren = 1 : 4."
+        ],
+        options: ["4 : 1", "1 : 4", "1 : 5", "4 : 5"],
+        answer: 1,
+        explanation: "Nisbah 1 epal kepada 4 oren ialah 1 : 4."
+      },
+      {
+        question: "Langkah 5: Dalam sebuah bakul terdapat 3 biji bola merah dan 12 biji bola biru. Nyatakan nisbah bilangan bola merah kepada bola biru dalam bentuk termudah.",
+        formula: "Permudahkan nisbah dengan membahagi kedua-dua nombor dengan pembahagi sepunya",
+        steps: [
+          "Nisbah asal = 3 : 12.",
+          "Bahagi kedua-dua nombor dengan 3: (3 ÷ 3) : (12 ÷ 3).",
+          "Nisbah termudah = 1 : 4."
+        ],
+        options: ["3 : 12", "1 : 3", "1 : 4", "1 : 5"],
+        answer: 2,
+        explanation: "3 : 12 dipermudahkan dengan membahagi 3 menjadi 1 : 4."
+      },
+      {
+        question: "Langkah 6: Nyatakan nisbah 1 kg kepada 500 g dalam bentuk termudah.",
+        formula: "Samakan unit kedua-dua kuantiti terlebih dahulu sebelum menulis nisbah",
+        steps: [
+          "Tukarkan 1 kg kepada gram: 1 kg = 1,000 g.",
+          "Tulis nisbah dalam unit sama: 1,000 : 500.",
+          "Permudahkan dengan membahagi 500 → 2 : 1."
+        ],
+        options: ["1 : 500", "1 : 5", "2 : 1", "10 : 5"],
+        answer: 2,
+        explanation: "1,000 g : 500 g = 2 : 1."
+      },
+      {
+        question: "Langkah 7: Nyatakan nisbah bilangan segi tiga kepada jumlah semua bentuk jika terdapat 2 segi tiga dan 6 bulatan.",
+        formula: "Nisbah Bahagian kepada Keseluruhan = Bahagian : Jumlah Semua",
+        steps: [
+          "Bilangan segi tiga = 2.",
+          "Jumlah semua bentuk = 2 + 6 = 8.",
+          "Nisbah = 2 : 8 → permudahkan dengan bahagi 2 → 1 : 4."
+        ],
+        options: ["2 : 6", "1 : 3", "1 : 4", "1 : 8"],
+        answer: 2,
+        explanation: "2 : (2 + 6) = 2 : 8 = 1 : 4."
+      },
+      {
+        question: "Langkah 8: Harga 5 buah buku latihan yang sama ialah RM 15. Hitung harga bagi 8 buah buku latihan itu menggunakan kaedah unitari.",
+        formula: "Kaedah Unitari: Cari nilai 1 unit dahulu (÷), kemudian darab dengan bilangan dikehendaki (×)",
+        steps: [
+          "Harga 1 buah buku = RM 15 ÷ 5 = RM 3.",
+          "Harga 8 buah buku = RM 3 × 8 = RM 24.",
+          "Jawapannya ialah RM 24."
+        ],
+        options: ["RM 21", "RM 24", "RM 27", "RM 30"],
+        answer: 1,
+        explanation: "1 buku = RM 3; 8 buku = RM 3 × 8 = RM 24."
+      },
+      {
+        question: "Langkah 9: Nisbah wang simpanan Ali kepada Abu ialah 1 : 5. Jika Ali ada RM 20, berapakah wang simpanan Abu?",
+        formula: "1 bahagian = RM 20 | Cari nilai 5 bahagian",
+        steps: [
+          "1 bahagian (Ali) = RM 20.",
+          "Abu mempunyai 5 bahagian: 5 × RM 20.",
+          "Wang simpanan Abu = RM 100."
+        ],
+        options: ["RM 25", "RM 80", "RM 100", "RM 120"],
+        answer: 2,
+        explanation: "1 unit = RM 20; 5 unit = 5 × RM 20 = RM 100."
+      },
+      {
+        question: "Langkah 10: Sebuah kereta bergerak sejauh 180 km menggunakan 15 liter petrol. Berapa jauh, dalam km, kereta itu boleh bergerak dengan 6 liter petrol?",
+        formula: "Cari jarak untuk 1 liter petrol dahulu, kemudian darab dengan 6 liter",
+        steps: [
+          "Jarak 1 liter petrol = 180 km ÷ 15 = 12 km.",
+          "Jarak 6 liter petrol = 12 km × 6 = 72 km.",
+          "Jawapannya ialah 72 km."
+        ],
+        options: ["60 km", "72 km", "84 km", "90 km"],
+        answer: 1,
+        explanation: "1 liter = 12 km; 6 liter = 12 × 6 = 72 km."
+      }
+    ],
+          quiz: [
+      { question: "1. Apakah koordinat bagi titik asalan pada satah Cartes?", options: ["(1, 1)", "(0, 0)", "(0, 1)", "(1, 0)"], answer: 1, explanation: "Titik asalan ialah persilangan paksi-x dan paksi-y pada (0, 0)." },
+      { question: "2. Titik M terletak pada paksi-x dengan jarak 5 unit dari asalan. Nyatakan koordinat titik M.", options: ["(0, 5)", "(5, 0)", "(5, 5)", "(1, 5)"], answer: 1, explanation: "Di atas paksi-x, nilai y = 0, maka koordinatnya ialah (5, 0)." },
+      { question: "3. Hitung jarak mengufuk dari titik P(1, 4) ke titik Q(9, 4).", options: ["4 unit", "8 unit", "10 unit", "0 unit"], answer: 1, explanation: "Jarak mengufuk = 9 − 1 = 8 unit." },
+      { question: "4. Hitung jarak mencancang dari titik R(3, 2) ke titik S(3, 9).", options: ["6 unit", "7 unit", "11 unit", "3 unit"], answer: 1, explanation: "Jarak mencancang = 9 − 2 = 7 unit." },
+      { question: "5. Hitung jarak mengufuk dan jarak mencancang dari K(2, 1) ke L(6, 8).", options: ["4 unit mengufuk, 7 unit mencancang", "7 unit mengufuk, 4 unit mencancang", "4 unit mengufuk, 8 unit mencancang", "8 unit mengufuk, 9 unit mencancang"], answer: 0, explanation: "Mengufuk: 6 − 2 = 4 unit; Mencancang: 8 − 1 = 7 unit." },
+      { question: "6. Titik D(8, 9) bergerak 3 unit ke kiri dan 4 unit ke bawah. Nyatakan koordinat baharunya.", options: ["(5, 5)", "(11, 13)", "(5, 13)", "(11, 5)"], answer: 0, explanation: "(8 − 3, 9 − 4) = (5, 5)." },
+      { question: "7. Sebuah segi empat tepat mempunyai bucu di (1, 1), (6, 1), (6, 4), dan titik X. Nyatakan koordinat titik X.", options: ["(1, 4)", "(4, 1)", "(6, 6)", "(1, 6)"], answer: 0, explanation: "Bucu keempat mesti selari x = 1 dan y = 4 → (1, 4)." },
+      { question: "8. Nyatakan nisbah 1 minggu kepada 3 hari.", options: ["1 : 3", "7 : 3", "3 : 7", "1 : 21"], answer: 1, explanation: "1 minggu = 7 hari → nisbah ialah 7 : 3." },
+      { question: "9. Nyatakan nisbah 250 ml kepada 1 liter dalam bentuk termudah.", options: ["250 : 1", "1 : 4", "1 : 5", "4 : 1"], answer: 1, explanation: "250 ml : 1,000 ml = 1 : 4." },
+      { question: "10. Dalam sebuah kelas ada 18 murid lelaki dan 24 murid perempuan. Nyatakan nisbah murid lelaki kepada semua murid dalam kelas itu.", options: ["3 : 4", "3 : 7", "4 : 7", "18 : 24"], answer: 1, explanation: "Jumlah murid = 18 + 24 = 42; 18 : 42 dipermudahkan (÷ 6) = 3 : 7." },
+      { question: "11. Nyatakan nisbah 40 sen kepada RM 2.00 dalam bentuk termudah.", options: ["40 : 2", "20 : 1", "1 : 5", "1 : 50"], answer: 2, explanation: "40 sen : 200 sen = 1 : 5." },
+      { question: "12. Harga bagi 6 batang pen yang sama ialah RM 21. Hitung harga bagi 10 batang pen itu.", options: ["RM 30", "RM 35", "RM 40", "RM 32"], answer: 1, explanation: "1 pen = RM 21 ÷ 6 = RM 3.50; 10 pen = RM 35." },
+      { question: "13. Sebuah mesin mencetak 320 helai kertas dalam 4 minit. Berapa helai kertas dicetak dalam 9 minit?", options: ["640", "720", "800", "680"], answer: 1, explanation: "1 minit = 80 helai; 9 minit = 80 × 9 = 720 helai." },
+      { question: "14. Nisbah panjang reben biru kepada reben merah ialah 1 : 6. Jika panjang reben merah ialah 54 cm, berapakah panjang reben biru?", options: ["6 cm", "8 cm", "9 cm", "12 cm"], answer: 2, explanation: "6 bahagian = 54 cm → 1 bahagian = 54 ÷ 6 = 9 cm." },
+      { question: "15. Nisbah umur adik kepada kakak ialah 1 : 3. Jika umur adik ialah 7 tahun, hitung jumlah umur mereka berdua.", options: ["21 tahun", "28 tahun", "24 tahun", "14 tahun"], answer: 1, explanation: "Kakak = 3 × 7 = 21 tahun; Jumlah = 7 + 21 = 28 tahun." },
+      { question: "16. Jisim 8 kotak kurma yang sama ialah 3.2 kg. Berapakah jisim, dalam g, bagi 3 kotak kurma itu?", options: ["400 g", "1,200 g", "1,600 g", "900 g"], answer: 1, explanation: "1 kotak = 3,200 g ÷ 8 = 400 g; 3 kotak = 1,200 g." },
+      { question: "17. Nisbah guli Aiman kepada guli Hakim ialah 1 : 4. Jika jumlah guli mereka ialah 45 biji, berapakah bilangan guli Hakim?", options: ["9 biji", "36 biji", "35 biji", "40 biji"], answer: 1, explanation: "Jumlah = 1 + 4 = 5 bahagian = 45 → 1 bahagian = 9; Hakim (4 bahagian) = 36 biji." },
+      { question: "18. Untuk membuat 3 jug air sirap, 450 ml pati sirap diperlukan. Berapa ml pati sirap diperlukan untuk 7 jug air sirap?", options: ["900 ml", "1,050 ml", "1,150 ml", "1,200 ml"], answer: 1, explanation: "1 jug = 150 ml; 7 jug = 150 × 7 = 1,050 ml." },
+      { question: "19. Pada pelan berskala, jarak 1 cm mewakili 5 km. Jika jarak dua bandar pada pelan ialah 6.4 cm, hitung jarak sebenar dalam km.", options: ["30 km", "32 km", "34 km", "64 km"], answer: 1, explanation: "6.4 × 5 km = 32 km." },
+      { question: "20. Seorang pekerja dibayar upah RM 96 untuk bekerja selama 8 jam. Hitung upahnya jika dia bekerja selama 11 jam.", options: ["RM 120", "RM 132", "RM 144", "RM 128"], answer: 1, explanation: "1 jam = RM 96 ÷ 8 = RM 12; 11 jam = RM 12 × 11 = RM 132." }
+    ]
   }
+
+    
  
 
 
